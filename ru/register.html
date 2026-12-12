@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Регистрация абитуриентов 8 класса — NAVOVAR</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="../main.css">
+</head>
+<body class="bg-light">
+
+    <div class="container py-5">
+        <div class="row justify-content-center">
+            <div class="col-lg-8">
+                
+                <div class="text-center mb-4">
+                    <a href="index.html" class="navbar-brand fs-3 text-dark text-decoration-none fw-bold">
+                        <i class="fa-solid fa-graduation-cap text-primary me-2"></i>NAVOVAR<span>.TJ</span>
+                    </a>
+                </div>
+
+                <div class="bg-white p-4 p-md-5 rounded-4 border shadow-sm mb-4">
+                    <div class="d-flex align-items-center mb-3">
+                        <div class="icon-box me-3 mb-0" style="background-color: rgba(13, 110, 253, 0.08); color: var(--primary-color);">
+                            <i class="fa-solid fa-user-shield"></i>
+                        </div>
+                        <div>
+                            <span class="text-primary small fw-bold">Приемная кампания 2026</span>
+                            <h2 class="fw-bold h3 text-dark mb-0">Целевой набор учащихся 8 классов</h2>
+                        </div>
+                    </div>
+                    
+                    <p class="text-muted leading-relaxed mb-3">
+                        Образовательное учреждение NAVOVAR объявляет набор абитуриентов на уникальную 4-летнюю программу опережающего развития «Технологии & IT» (период обучения: 2026–2030 гг.). 
+                    </p>
+
+                    <div class="p-3 rounded-3 bg-light border-start border-danger border-3 my-3">
+                        <small class="fw-bold d-block text-danger mb-1"><i class="fa-solid fa-triangle-exclamation me-1"></i> Критерии отбора и условия сохранения места:</small>
+                        <ul class="small text-muted ps-3 mb-0">
+                            <li><strong>Ограничение по возрасту:</strong> К рассмотрению принимаются заявления <span class="text-dark fw-bold">строго от учащихся 8 классов</span> общеобразовательных школ.</li>
+                            <li><strong>Вступительный фильтр:</strong> Зачисление происходит только по результатам обязательного тестирования на математическую логику и базовую компьютерную грамотность.</li>
+                            <li><strong>Условие обучения (4 года):</strong> Полный курс рассчитан на 4 года, однако перевод на каждый последующий год обучения осуществляется <span class="text-dark fw-bold">исключительно для успевающих студентов</span> по итогам ежегодных экзаменов и практических проектов.</li>
+                        </ul>
+                    </div>
+
+                    <p class="text-muted small mb-0">
+                        <i class="fa-solid fa-clock me-1 text-primary"></i> <strong>График занятий:</strong> 3 раза в неделю с 15:00 до 17:00 (для каждой группы индивидуальное расписание дней недели).
+                    </p>
+                </div>
+
+                <div class="bg-white p-4 p-md-5 rounded-4 border shadow-sm">
+                    <h4 class="fw-bold h5 mb-4"><i class="fa-solid fa-id-card text-success me-2"></i>Подача заявки на тестирование</h4>
+
+                    <div id="formAlert" class="alert d-none" role="alert"></div>
+                    
+                    <form id="studentForm" class="row g-3" novalidate>
+                        
+                        <div class="col-12"><h6 class="fw-bold text-secondary border-bottom pb-2 mb-3">Сведения об абитуриенте</h6></div>
+                        
+                        <div class="col-md-6">
+                            <label class="form-label text-muted small fw-medium">Фамилия <span class="text-danger">*</span></label>
+                            <input type="text" name="lastName" class="form-control rounded-3" placeholder="Например: Рахимов" required>
+                        </div>
+                        
+                        <div class="col-md-6">
+                            <label class="form-label text-muted small fw-medium">Имя <span class="text-danger">*</span></label>
+                            <input type="text" name="firstName" class="form-control rounded-3" placeholder="Например: Анушервон" required>
+                        </div>
+
+                        <div class="col-md-6">
+                            <label class="form-label text-muted small fw-medium">Общеобразовательное учреждение <span class="text-danger">*</span></label>
+                            <input type="text" name="schoolNumber" class="form-control rounded-3" placeholder="Например: Гимназия №1 или Школа №15" required>
+                        </div>
+
+                        <div class="col-md-6">
+                            <label class="form-label text-muted small fw-medium">Текущий класс обучения <span class="text-danger">*</span></label>
+                            <select name="currentClass" class="form-select rounded-3 text-dark fw-bold" style="background-color: rgba(13, 110, 253, 0.04);" required>
+                                <option value="8" selected>8 класс (Целевой прием)</option>
+                            </select>
+                            <div class="form-text text-primary x-small">Прием на данный поток открыт только для учащихся 8 классов.</div>
+                        </div>
+
+                        <div class="col-12">
+                            <label class="form-label text-muted small fw-medium">Личный телефон ученика <span class="text-secondary">(если есть)</span></label>
+                            <div class="input-group">
+                                <span class="input-group-text bg-light rounded-start-3">+992</span>
+                                <input type="tel" name="phone" class="form-control rounded-end-3" placeholder="900000000" pattern="[0-9]{9}" title="Введите 9 цифр номера телефона">
+                            </div>
+                        </div>
+
+                        <div class="col-12 pt-3"><h6 class="fw-bold text-secondary border-bottom pb-2 mb-3">Контакты родителей / законных представителей</h6></div>
+
+                        <div class="col-12">
+                            <label class="form-label text-muted small fw-medium">Номер телефона родителя <span class="text-danger">*</span></label>
+                            <div class="input-group">
+                                <span class="input-group-text bg-light rounded-start-3">+992</span>
+                                <input type="tel" name="parentPhone" class="form-control rounded-end-3" placeholder="935000000" pattern="[0-9]{9}" title="Введите 9 цифр номера телефона родителя" required>
+                            </div>
+                            <div class="form-text small text-muted">На данный номер телефона будет отправлено SMS-уведомление с датой, временем и точным адресом проведения логического тестирования.</div>
+                        </div>
+
+                        <div class="col-12 pt-3">
+                            <button type="submit" id="submitBtn" class="btn btn-primary w-100 py-2.5 rounded-pill fw-bold shadow">
+                                <i class="fa-solid fa-file-signature me-2"></i>Зарегистрироваться на тестирование
+                            </button>
+                        </div>
+                    </form>
+                    
+                </div>
+
+                <div class="text-center mt-4">
+                    <a href="index.html" class="text-muted small text-decoration-none"><i class="fa-solid fa-arrow-left me-1"></i> Вернуться на главную страницу</a>
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+      (function () {
+        const form = document.getElementById('studentForm');
+        const alertEl = document.getElementById('formAlert');
+        const submitBtn = document.getElementById('submitBtn');
+
+        function showAlert(type, message) {
+          alertEl.className = 'alert alert-' + type;
+          alertEl.textContent = message;
+          alertEl.classList.remove('d-none');
+          alertEl.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+        }
+
+        form.addEventListener('submit', async function (e) {
+          e.preventDefault();
+          alertEl.classList.add('d-none');
+
+          if (!form.checkValidity()) {
+            form.reportValidity();
+            return;
+          }
+
+          const payload = Object.fromEntries(new FormData(form).entries());
+
+          submitBtn.disabled = true;
+          submitBtn.innerHTML = '<span class="spinner-border spinner-border-sm me-2"></span>Отправка…';
+
+          try {
+            const res = await fetch('/api/students', {
+              method: 'POST',
+              headers: { 'Content-Type': 'application/json' },
+              body: JSON.stringify(payload),
+            });
+            const data = await res.json();
+
+            if (!res.ok || !data.success) {
+              throw new Error(data.message || 'Не удалось отправить заявку');
+            }
+
+            showAlert('success', data.message);
+            form.reset();
+            form.currentClass.value = '8';
+          } catch (err) {
+            showAlert('danger', err.message || 'Ошибка сети. Попробуйте позже.');
+          } finally {
+            submitBtn.disabled = false;
+            submitBtn.innerHTML = '<i class="fa-solid fa-file-signature me-2"></i>Зарегистрироваться на тестирование';
+          }
+        });
+      })();
+    </script>
+</body>
+</html>

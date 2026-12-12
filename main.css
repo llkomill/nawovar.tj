@@ -1,0 +1,227 @@
+:root {
+    --primary-color: #0d6efd;
+    --secondary-color: #0b5ed7;
+    --dark-text: #1e293b;
+    --light-bg: #f8fafc;
+    --accent-color: #10b981;
+}
+
+body {
+    font-family: 'Inter', 'Vazirmatn', sans-serif;
+    background-color: var(--light-bg);
+    color: #334155;
+    scroll-behavior: smooth;
+}
+
+/* Верхняя информационная панель */
+.top-bar {
+    background-color: #f1f5f9;
+    font-size: 0.85rem;
+    border-bottom: 1px solid #e2e8f0;
+    padding: 0.4rem 0;
+}
+.top-bar a {
+    color: #64748b;
+    text-decoration: none;
+}
+.top-bar a:hover {
+    color: var(--primary-color);
+}
+
+/* Светлая и прозрачная навигационная панель */
+.navbar {
+    background-color: rgba(255, 255, 255, 0.90) !important;
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    box-shadow: 0 4px 20px rgba(0,0,0,0.03);
+    border-bottom: 1px solid rgba(226, 232, 240, 0.8);
+    transition: all 0.3s ease;
+}
+
+.navbar-brand {
+    font-weight: 800;
+    letter-spacing: 0.5px;
+    color: var(--dark-text) !important;
+    font-size: 1.5rem;
+}
+
+.navbar-brand span {
+    color: var(--primary-color);
+}
+
+.nav-link {
+    color: #475569 !important;
+    font-weight: 500;
+    font-size: 0.95rem;
+    padding: 0.5rem 1rem !important;
+    transition: color 0.2s ease;
+}
+
+.nav-link:hover, .nav-link.active {
+    color: var(--primary-color) !important;
+}
+
+/* Горизонтальное выпадающее меню при наведении на ПК */
+@media (min-width: 992px) {
+    .dropdown:hover .dropdown-menu {
+        display: block;
+        margin-top: 0;
+        opacity: 1;
+        visibility: visible;
+        transform: translateY(0);
+    }
+    .dropdown-menu {
+        display: block;
+        opacity: 0;
+        visibility: hidden;
+        transform: translateY(10px);
+        transition: all 0.25s ease;
+    }
+}
+
+.dropdown-menu {
+    background-color: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 10px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+    padding: 0.5rem 0;
+}
+
+.dropdown-item {
+    color: #475569;
+    padding: 0.6rem 1.5rem;
+    font-weight: 400;
+    font-size: 0.9rem;
+    transition: all 0.2s ease;
+}
+
+.dropdown-item:hover {
+    background-color: rgba(13, 110, 253, 0.05);
+    color: var(--primary-color);
+    padding-left: 1.8rem;
+}
+
+/* Переключатель языков */
+.lang-selector .btn-lang {
+    border: 1px solid #cbd5e1;
+    background: #ffffff;
+    color: #475569;
+    font-weight: 600;
+    font-size: 0.85rem;
+    padding: 0.4rem 0.9rem;
+    border-radius: 50rem;
+}
+.lang-selector .btn-lang:hover {
+    background: #f8fafc;
+    border-color: #94a3b8;
+}
+
+/* Главный баннер (Hero) в стиле ai.cit.tj — тёмный, глубокий, контрастный */
+.hero-section {
+    background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);
+    position: relative;
+    padding: 140px 0 100px;
+    overflow: hidden;
+}
+
+/* Эффект футуристичной сетки/свечения на фоне */
+.hero-section::before {
+    content: '';
+    position: absolute;
+    top: 0; left: 0; right: 0; bottom: 0;
+    background: radial-gradient(circle at 80% 20%, rgba(13, 110, 253, 0.15) 0%, transparent 50%);
+    pointer-events: none;
+}
+
+.hero-title {
+    font-size: 2.8rem;
+    font-weight: 800;
+    color: #ffffff;
+    line-height: 1.3;
+    margin-bottom: 1.5rem;
+}
+
+.hero-title span {
+    color: #38bdf8; /* Голубой неоновый акцент на тёмном фоне */
+}
+
+.hero-desc {
+    color: #94a3b8 !important;
+}
+
+/* Карточки направлений */
+.direction-card {
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+    padding: 2.5rem 2rem;
+    height: 100%;
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.direction-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 20px 40px rgba(0,0,0,0.02);
+    border-color: var(--primary-color);
+}
+
+.icon-box {
+    width: 55px;
+    height: 55px;
+    background-color: rgba(13, 110, 253, 0.08);
+    color: var(--primary-color);
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.4rem;
+    margin-bottom: 1.5rem;
+}
+
+/* Специфические стили для поддержки RTL направления текста */
+body.rtl {
+    direction: rtl;
+    text-align: right;
+}
+body.rtl .ms-auto {
+    margin-right: auto !important;
+    margin-left: 0 !important;
+}
+body.rtl .dropdown-item:hover {
+    padding-left: 1.5rem;
+    padding-right: 1.8rem;
+}
+
+/* Подвал */
+footer {
+    background-color: #0f172a;
+    color: #94a3b8;
+    padding: 5rem 0 2rem;
+}
+footer h5 {
+    color: #ffffff;
+    font-weight: 600;
+    margin-bottom: 1.5rem;
+}
+footer a {
+    color: #94a3b8;
+    text-decoration: none;
+    transition: color 0.2s;
+}
+footer a:hover {
+    color: #ffffff;
+}
+.footer-bottom {
+    border-top: 1px solid #334155;
+    margin-top: 4rem;
+    padding-top: 2rem;
+}
+/* Исправление видимости текста активной вкладки */
+.nav-pills .nav-link.active {
+    color: #ffffff !important;
+    background-color: var(--primary-color);
+}
+.nav-pills .nav-link {
+    color: var(--dark-text);
+    border: 1px solid #e2e8f0;
+}

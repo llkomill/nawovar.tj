@@ -1,0 +1,430 @@
+<!DOCTYPE html>
+<html lang="tg">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Даргоҳи омӯзишии ҳуши маснуъӣ ва таҳсилоти рақамӣ (диҷитал) барои ҳама — NAVOVAR</title>
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Google Fonts & FontAwesome -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+<!-- Иконкаҳои парчам (flag-icons) -->
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/lipis/flag-icons@7.2.3/css/flag-icons.min.css"/>    
+<!-- Стилҳои умумии лоиҳа -->
+    <link rel="stylesheet" href="main.css">
+</head>
+<body>
+
+    <!-- Навори хурди болоӣ -->
+    <div class="top-bar d-none d-md-block">
+        <div class="container d-flex justify-content-between align-items-center">
+            <div>
+                <span class="me-3"><i class="fa-solid fa-location-dot me-1 text-primary"></i> Шаҳри Душанбе, хиёбони Рӯдакӣ, 57</span>
+                <span><i class="fa-solid fa-phone me-1 text-primary"></i> +992 (44) 600-11-11</span>
+            </div>
+            <div>
+                <a href="#" class="me-3"><i class="fa-brands fa-telegram"></i></a>
+                <a href="#" class="me-3"><i class="fa-brands fa-facebook"></i></a>
+                <a href="#"><i class="fa-brands fa-instagram"></i></a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Навигасия (Сарлавҳаи равшан) -->
+    <nav class="navbar navbar-expand-lg navbar-light sticky-top">
+        <div class="container">
+            <a class="navbar-brand" href="#"><i class="fa-solid fa-graduation-cap me-2 text-primary"></i>NAVOVAR<span>.TJ</span></a>
+            
+            <div class="d-flex order-lg-3 gap-2 align-items-center">
+                <!-- Интихобгари забон -->
+                <div class="dropdown lang-selector">
+                    <button class="btn btn-lang dropdown-toggle" type="button" id="langDropdown" data-bs-toggle="dropdown" aria-expanded="false">
+                        <i class="fa-solid fa-globe me-1"></i> TG
+                    </button>
+                    <ul class="dropdown-menu dropdown-menu-end" aria-labelledby="langDropdown">
+                        <li><a class="dropdown-item" href="index.html">Тоҷикӣ (TG)</a></li>
+                        <li><a class="dropdown-item" href="fa/index.html">فارسی (FA)</a></li>
+                        <li><a class="dropdown-item" href="ru/index.html">Русский (RU)</a></li>
+                        <li><a class="dropdown-item" href="en/index.html">English (EN)</a></li>
+                    </ul>
+                </div>
+                
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavbar" aria-controls="mainNavbar" aria-expanded="false" aria-label="Тағйири вазъияти навигасия">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+            </div>
+
+            <div class="collapse navbar-collapse order-lg-2" id="mainNavbar">
+                <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+                    <li class="nav-item"><a class="nav-link active" href="#home">Саҳифаи аслӣ</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#program">Барномаи омӯзишӣ</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#about">Дар бораи омӯзишгоҳ</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contacts">Тамосҳо</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Баннери аслӣ (Hero) -->
+    <section id="home" class="hero-section">
+        <div class="container">
+            <div class="row align-items-center g-5">
+                <div class="col-lg-8">
+                    <span class="badge bg-primary-subtle text-primary border border-primary-subtle px-3 py-2 rounded-pill mb-3" style="font-weight:600;">Муассисаи омӯзишии муштараки беруназмактабӣ</span>
+                    <h1 class="hero-title">Омӯзиш ва баҳрабардорӣ аз технологияҳои навини иттилоотӣ ва иртиботии <span>Навовар</span></h1>
+                    <p class="lead text-muted mb-4">
+                        Давраи ҳадафманди чорсола (2026–2030 м.) вижаи донишомӯзони синфи ҳаштуми мактабҳои миёнаи умумӣ. Пазириш тавассути донишсанҷӣ (тест) сурат мегирад. Танҳо донишомӯзони муваффақ ба идомаи таҳсил дар марҳилаҳои баъдӣ роҳ меёбанд.
+                    </p>
+                    <div class="d-flex gap-3">
+                        <a href="register.html" class="btn btn-primary btn-lg px-4 rounded-pill"><i class="fa-solid fa-user-plus me-2"></i>Қабул танҳо донишомӯзони синфи ҳаштум (бо озмуни донишсанҷӣ)</a>
+						<a href="mentor.html" class="btn btn-outline-secondary btn-lg px-4 rounded-pill"><i class="fa-solid fa-chalkboard-user me-2"></i>Мураббӣ шавед</a>
+                    </div>
+                </div>
+                <div class="col-lg-4 text-center d-none d-lg-block">
+                    <i class="fa-solid fa-network-wired text-primary-emphasis" style="font-size: 11rem; opacity: 0.12;"></i>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Барномаи омӯзишии ислоҳшудаи ҷадид -->
+    <section id="program" class="py-5 my-4">
+        <div class="container">
+            <div class="text-center mb-5">
+                <span class="badge bg-success-subtle text-success border border-success-subtle px-3 py-2 rounded-pill mb-2" style="font-weight:600;">
+                    <i class="fa-solid fa-robot me-1"></i> Истифодаи пайваста аз дастёри ҳуши маснуъӣ дар ҳар дарс
+                </span>
+                <h2 class="fw-bold">Барномаи бунёдини 4-сола «Технологияҳо ва IT»</h2>
+                <p class="text-muted max-width-700 mx-auto">
+                    Масири ҷомеъ барои донишомӯзон (синфи ҳаштум) барои солҳои 2026–2030. <br>
+                    <strong>Барномаи синфҳо:</strong> 3 бор дар ҳафта аз соати 15:00 то 17:00 барои ҳар гурӯҳ.
+                </p>
+            </div>
+
+            <!-- Табҳои солҳои таҳсилӣ (Bootstrap Tabs) -->
+            <ul class="nav nav-pills justify-content-center mb-4 gap-2" id="programTabs" role="tablist">
+                <li class="nav-item" role="presentation">
+                    <button class="nav-link active rounded-pill px-4" id="year1-tab" data-bs-toggle="tab" data-bs-target="#year1" type="button" role="tab">Соли 1 (2026-2027)</button>
+                </li>
+                <li class="nav-item" role="presentation">
+                    <button class="nav-link rounded-pill px-4" id="year2-tab" data-bs-toggle="tab" data-bs-target="#year2" type="button" role="tab">Соли 2 (2027-2028)</button>
+                </li>
+                <li class="nav-item" role="presentation">
+                    <button class="nav-link rounded-pill px-4" id="year3-tab" data-bs-toggle="tab" data-bs-target="#year3" type="button" role="tab">Соли 3 (2028-2029)</button>
+                </li>
+                <li class="nav-item" role="presentation">
+                    <button class="nav-link rounded-pill px-4" id="year4-tab" data-bs-toggle="tab" data-bs-target="#year4" type="button" role="tab">Соли 4 (2029-2030)</button>
+                </li>
+            </ul>
+
+            <!-- Мӯҳтавои табҳо -->
+            <div class="tab-content bg-white p-4 p-md-5 rounded-4 border shadow-sm" id="programTabsContent">
+                
+                <!-- СОЛИ 1 -->
+                <div class="tab-pane fade show active" id="year1" role="tabpanel">
+					<div class="row g-4 align-items-center">
+						<div class="col-lg-7">
+							<div class="d-flex align-items-center mb-3">
+								<div class="icon-box me-3 mb-0"><i class="fa-solid fa-desktop"></i></div>
+								<div>
+									<span class="text-primary small fw-bold">Сатҳ: Муқаддамотӣ (Асосҳои улуми компютер барои пояҳои 5 то 11)</span>
+									<h3 class="fw-bold h4 mb-0">Асосҳои улуми компютер: аз сифр то ҳирфаӣ</h3>
+								</div>
+							</div>
+							<p class="text-muted">
+								Оғози бунёдини вуруд ба дунёи улуми компютер. Баррасии моҳияти иттилоот, дастгоҳҳои ададнависӣ, усулҳои кодгузории додаҳо ва ҳамчунин меъмории компютерҳо ва шабакаҳои имрӯзӣ.
+							</p>
+							
+							<div class="p-3 rounded-3 bg-light border-start border-primary border-3 my-3">
+								<small class="fw-bold d-block text-dark mb-1"><i class="fa-solid fa-microchip me-1 text-primary"></i> Нақши дастёри ҳуши маснуъӣ дар соли аввал:</small>
+								<span class="small text-muted">Роҳнамои таъомулӣ. Ба донишомӯз кумак мекунад ададҳоро байни дастгоҳҳои ададнависӣ «дар лаҳза» табдил кунад, ҷадвалҳои кодгузориро тавзеҳ медиҳад ва пас аз ҳар мабҳас озмунҳои кӯтоҳи озмоишӣ месозад.</span>
+							</div>
+						</div>
+						<div class="col-lg-5">
+							<div class="list-group list-group-flush border rounded-3 bg-light">
+								<div class="list-group-item d-flex justify-content-between align-items-center bg-transparent">
+									<span><i class="fa-solid fa-circle-play me-2 text-primary small"></i>Иттилоот, анвоъ ва вижагиҳои он</span>
+									<span class="badge bg-secondary rounded-pill">Тафкикшуда бар ҳисоби соат</span>
+								</div>
+								<div class="list-group-item d-flex justify-content-between align-items-center bg-transparent">
+									<span><i class="fa-solid fa-circle-play me-2 text-primary small"></i>Дастгоҳҳои ададнависӣ (дудуӣ, ҳаштҳаштӣ, шонздаҳшонздаҳӣ)</span>
+									<span class="badge bg-secondary rounded-pill">Тафкикшуда бар ҳисоби соат</span>
+								</div>
+								<div class="list-group-item d-flex justify-content-between align-items-center bg-transparent">
+									<span><i class="fa-solid fa-circle-play me-2 text-primary small"></i>Намоиш ва кодгузории иттилооти матнӣ, тасвирӣ ва савтӣ</span>
+									<span class="badge bg-secondary rounded-pill">Тафкикшуда бар ҳисоби соат</span>
+								</div>
+								<div class="list-group-item d-flex justify-content-between align-items-center bg-transparent">
+									<span><i class="fa-solid fa-circle-play me-2 text-primary small"></i>Асосҳои мантиқии мошинҳои ҳисобгар, меъмории компютер ва системаи омил</span>
+									<span class="badge bg-secondary rounded-pill">Тафкикшуда бар ҳисоби соат</span>
+								</div>
+							</div>
+						</div>
+					</div>
+				</div>
+
+                <!-- СОЛИ 2 -->
+                <div class="tab-pane fade" id="year2" role="tabpanel">
+                    <div class="row g-4 align-items-center">
+                        <div class="col-lg-7">
+                            <div class="d-flex align-items-center mb-3">
+                                <div class="icon-box me-3 mb-0" style="background-color:rgba(245,158,11,0.08); color:#f59e0b;"><i class="fa-brands fa-python"></i></div>
+                                <div>
+                                    <span class="text-warning small fw-bold">Сатҳ: Муҳандисӣ (Пояи ҳаштум +)</span>
+                                    <h3 class="fw-bold h4 mb-0">Барноманависӣ ва барноманависии шайъгаро (OOP) бо Пайтон</h3>
+                                </div>
+                            </div>
+                            <p class="text-muted">Вуруди амиқ ба тавсиаи нармафзор. Фарогирии сохторҳои дода, наҳви забони Пайтон, улгуи барноманависии шайъгаро (OOP), кор бо китобхонаҳо ва пойгоҳҳои дода.</p>
+                            
+                            <div class="p-3 rounded-3 bg-light border-start border-warning border-3 my-3">
+                                <small class="fw-bold d-block text-dark mb-1"><i class="fa-solid fa-code-branch me-1 text-warning"></i> Нақши дастёри ҳуши маснуъӣ дар соли дувум:</small>
+                                <span class="small text-muted">Ҳамроҳи маҷозӣ дар бозбинии код (Code Review). Ба ёфтани ғалатҳо (багҳо) кумак мекунад, хатоҳои мантиқӣ дар кодро тавзеҳ медиҳад ва беҳинасозии алгоритмҳоро пешниҳод мекунад.</span>
+                            </div>
+                        </div>
+                        <div class="col-lg-5">
+                            <div class="list-group list-group-flush border rounded-3 bg-light">
+                                <div class="list-group-item d-flex justify-content-between align-items-center bg-transparent">
+                                    <span><i class="fa-solid fa-circle-play me-2 text-warning small"></i>Наҳв ва сохторҳои дода</span>
+                                    <span class="badge bg-secondary rounded-pill">Тафкикшуда бар ҳисоби соат</span>
+                                </div>
+                                <div class="list-group-item d-flex justify-content-between align-items-center bg-transparent">
+                                    <span><i class="fa-solid fa-circle-play me-2 text-warning small"></i>Мафоҳими барноманависии шайъгаро (классҳо, ашёҳо)</span>
+                                    <span class="badge bg-secondary rounded-pill">Тафкикшуда бар ҳисоби соат</span>
+                                </div>
+                                <div class="list-group-item d-flex justify-content-between align-items-center bg-transparent">
+                                    <span><i class="fa-solid fa-circle-play me-2 text-warning small"></i>Тавсиаи барномаҳои корбурдӣ</span>
+                                    <span class="badge bg-secondary rounded-pill">Тафкикшуда бар ҳисоби соат</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- СОЛИ 3 -->
+                <div class="tab-pane fade" id="year3" role="tabpanel">
+                    <div class="row g-4 align-items-center">
+                        <div class="col-lg-7">
+                            <div class="d-flex align-items-center mb-3">
+                                <div class="icon-box me-3 mb-0" style="background-color:rgba(16,185,129,0.08); color:var(--accent-color);"><i class="fa-solid fa-calculator"></i></div>
+                                <div>
+                                    <span class="text-success small fw-bold">Сатҳ: Илмӣ</span>
+                                    <h3 class="fw-bold h4 mb-0">Ёдгирии мошин ва асосҳои риёзиёти ҳуши маснуъӣ</h3>
+                                </div>
+                            </div>
+                            <p class="text-muted">Мутолиаи Асосҳои риёзии ҳуши маснуъӣ: унсурҳои алгебраи хаттӣ, назарияи эҳтимолот ва анализи риёзӣ. Тарроҳии моделҳои классикии ёдгирии мошин (Machine Learning) ва меъмории шабакаҳои асабии сода.</p>
+                            
+                            <div class="p-3 rounded-3 bg-light border-start border-success border-3 my-3">
+                                <small class="fw-bold d-block text-dark mb-1"><i class="fa-solid fa-square-root-variable me-1 text-success"></i> Нақши дастёри ҳуши маснуъӣ дар соли савум:</small>
+                                <span class="small text-muted">Тамриндиҳандаи риёзӣ. Маҷмӯадодаҳоро барои омӯзиши моделҳо тавлид мекунад, фазоҳои чандбуъдӣ ва функсияи (тавобеи) зиёнро тасвирсозӣ мекунад ва формулаҳои печидаро тавзеҳ медиҳад.</span>
+                            </div>
+                        </div>
+                        <div class="col-lg-5">
+                            <div class="list-group list-group-flush border rounded-3 bg-light">
+                                <div class="list-group-item d-flex justify-content-between align-items-center bg-transparent">
+                                    <span><i class="fa-solid fa-circle-play me-2 text-success small"></i>Анализи риёзӣ ва алгебраи хаттӣ</span>
+                                    <span class="badge bg-secondary rounded-pill">Тафкикшуда бар ҳисоби соат</span>
+                                </div>
+                                <div class="list-group-item d-flex justify-content-between align-items-center bg-transparent">
+                                    <span><i class="fa-solid fa-circle-play me-2 text-success small"></i>Алгоритмҳои ёдгирии классикии мошинӣ </span>
+                                    <span class="badge bg-secondary rounded-pill">Тафкикшуда бар ҳисоби соат</span>
+                                </div>
+                                <div class="list-group-item d-flex justify-content-between align-items-center bg-transparent">
+                                    <span><i class="fa-solid fa-circle-play me-2 text-success small"></i>Назарияи шабакаҳои асабӣ</span>
+                                    <span class="badge bg-secondary rounded-pill">Тафкикшуда бар ҳисоби соат</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- СОЛИ 4 -->
+                <div class="tab-pane fade" id="year4" role="tabpanel">
+                    <div class="row g-4 align-items-center">
+                        <div class="col-lg-7">
+                            <div class="d-flex align-items-center mb-3">
+                                <div class="icon-box me-3 mb-0" style="background-color:rgba(13,110,253,0.08); color:var(--primary-color);"><i class="fa-solid fa-brain"></i></div>
+                                <div>
+                                    <span class="text-primary small fw-bold">Сатҳ: Тахассусӣ (Поёнӣ)</span>
+                                    <h3 class="fw-bold h4 mb-0">Ёдгирии амиқ, илми дода ва кори амалии ҳуши маснуъӣ</h3>
+                                </div>
+                            </div>
+                            <p class="text-muted">Тарроҳии шабакаҳои асабии амиқи печида (Deep Learning), биноии компютерӣ, пардозиши забони табиӣ (NLP). Ошноӣ бо илми дода (Data Science). Поёни сол — дифоъ аз лоиҳаи амалии ниҳоӣ барои бакоргирии ҳуши маснуъӣ дар бахши воқеӣ.</p>
+                            
+                            <div class="p-3 rounded-3 bg-light border-start border-primary border-3 my-3">
+                                <small class="fw-bold d-block text-dark mb-1"><i class="fa-solid fa-graduation-cap me-1 text-primary"></i> Нақши дастёри ҳуши маснуъӣ дар соли чаҳорум:</small>
+                                <span class="small text-muted">Ҳамкори аршади фаннӣ (Senior Engineer). Дар барномарезии меъмории лоиҳаи поённома, беҳинасозии вазнҳои шабакаҳои асабӣ ва истиқрори моделҳо ёрӣ мерасонад.</span>
+                            </div>
+                        </div>
+                        <div class="col-lg-5">
+                            <div class="list-group list-group-flush border rounded-3 bg-light">
+                                <div class="list-group-item d-flex justify-content-between align-items-center bg-transparent">
+                                    <span><i class="fa-solid fa-circle-play me-2 text-primary small"></i>Шабакаҳои асабии амиқ (Deep Learning)</span>
+                                    <span class="badge bg-secondary rounded-pill">Тафкикшуда бар ҳисоби соат</span>
+                                </div>
+                                <div class="list-group-item d-flex justify-content-between align-items-center bg-transparent">
+                                    <span><i class="fa-solid fa-circle-play me-2 text-primary small"></i>Таҳлили калондодаҳо (Data Science)</span>
+                                    <span class="badge bg-secondary rounded-pill">Тафкикшуда бар ҳисоби соат</span>
+                                </div>
+                                <div class="list-group-item d-flex justify-content-between align-items-center bg-transparent">
+                                    <span><i class="fa-solid fa-circle-play me-2 text-primary small"></i>Дифоъ аз лоиҳаи поённомаи ҳуши маснуъӣ</span>
+                                    <span class="badge bg-success text-white rounded-pill">Поёни давра</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Дар бораи омӯзишгоҳ / Муфоди оиннома -->
+    <section id="about" class="py-5 bg-white border-top border-bottom">
+        <div class="container">
+            <div class="row g-5 align-items-center">
+                <div class="col-lg-6">
+                    <h2 class="fw-bold mb-4">Вазъи ҳуқуқии муассиса</h2>
+                    <p class="text-muted mb-4">
+                        Муассисаи омӯзишии муштараки берун аз мактаби технологияҳои иттилоотӣ ва иртиботот <strong>«Навовар»</strong> бо мусоидат ва талошҳои Хадамоти алоқа назди Ҳукумати Ҷумҳурии Тоҷикистон, ҶСК «Бобилон-Ти» ва шаҳрванди Ҷумҳурии Тоҷикистон Шарипов Толиб Зарифович (Толиб Розӣ) таъсис шудааст. Фаъолияти он комилан тобеи қонунҳои Ҷумҳурии Тоҷикистон аст.
+                    </p>
+                    <div class="d-flex mb-3">
+                        <div class="text-primary me-3 fs-5"><i class="fa-solid fa-circle-check"></i></div>
+                        <div>
+                            <h5 class="fw-bold h6 mb-1">Стандартҳои давлатӣ</h5>
+                            <p class="text-muted small mb-0">Интобоқи комил бо Қонуни асосии Ҷумҳурии Тоҷикистон, Қонуни Ҷумҳурии Тоҷикистон «Дар бораи маориф ва парвариш» ва дигар асноди меъёрӣ-ҳуқуқӣ.</p>
+                        </div>
+                    </div>
+                    <div class="d-flex mb-3">
+                        <div class="text-primary me-3 fs-5"><i class="fa-solid fa-circle-check"></i></div>
+                        <div>
+                            <h5 class="fw-bold h6 mb-1">Муҳити чандзабона</h5>
+                            <p class="text-muted small mb-0">Номи расмии муассиса дар оиннома ба забони давлатӣ (тоҷикӣ), русӣ ва англисӣ тасбит шудааст.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                    <div class="p-4 rounded-4" style="background-color: var(--light-bg); border: 1px solid #e2e8f0;">
+                        <h4 class="fw-bold h5 mb-3"><i class="fa-solid fa-building-shield text-primary me-2"></i>Гузидае аз оиннома (Муқаррароти умумӣ)</h4>
+                        <hr>
+                        <p class="small text-muted"><strong>Банди 4:</strong> Муассиса шахсияти ҳуқуқии мустақил аст, дорои амволи маҷзо, тавозуни мустақил, ҳисобҳои бонкӣ ба арзи миллӣ ва хориҷӣ, мӯҳри гирд ва тамға бо номи худ мебошад.</p>
+                        <p class="small text-muted mb-0"><strong>Банди 11:</strong> Муассиса ҳақ дорад омӯзиши ройгонро барои донишомӯзон ва мутахассисони ҷавон созмондеҳӣ ва иҷро кунад ва ҳамчунин давраҳои тахассусии пуллиро роҳандозӣ намояд.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+	<section class="py-5 bg-primary text-white position-relative overflow-hidden">
+    <div class="position-absolute top-0 start-0 w-100 h-100" style="opacity: 0.05; background-image: linear-gradient(rgba(255,255,255,0.1) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,0.1) 1px, transparent 1px); background-size: 20px 20px;"></div>
+    
+    <div class="container position-relative">
+        <div class="row align-items-center g-4">
+            <div class="col-lg-8 text-center text-lg-start">
+                <span class="badge bg-white text-primary px-3 py-2 rounded-pill mb-3 fw-bold">Ташкили тими NAVOVAR</span>
+                <h3 class="fw-bold h2 mb-2">Аз омӯзгорон ва менторҳои IT барои ҳамкорӣ даъват мекунем</h3>
+                <p class="mb-3 opacity-90 leading-relaxed">
+                    Оё дар заминаи улуми компютер, барноманависии Пайтон, илми дода ё ҳуши маснуъӣ мутахассис ҳастед? Мехоҳед дар омӯзиши насли ҷадиди раҳбарони фанноварии Тоҷикистон бар асоси барномае пешрав мушорикат кунед? Дархости худро ба феҳристи менторҳои мо ирсол кунед.
+                </p>
+                <p class="mb-0 small opacity-90">
+                    <i class="fa-solid fa-calendar-check me-1"></i>
+                    <strong>Нишасти ҳузурии менторҳо:</strong> ҳар сешанбе ва панҷшанбе, соати 15:00 — 17:00, макон: шаҳри Душанбе, хиёбони Мирзо Турсунзода, кӯчаи 1, 8/1.
+                </p>
+            </div>
+            <div class="col-lg-4 text-center text-lg-end">
+                <a href="mentor.html" class="btn btn-light btn-lg px-5 py-3 rounded-pill fw-bold text-primary shadow">
+                    <i class="fa-solid fa-user-plus me-2"></i>Ментор шавед
+                </a>
+            </div>
+        </div>
+    </div>
+</section>
+
+    <!-- Тамосҳо -->
+    <section id="contacts" class="py-5 my-4">
+        <div class="container">
+            <div class="row g-5">
+                <div class="col-lg-5">
+                    <h2 class="fw-bold mb-4">Бо мо тамос бигиред</h2>
+                    <p class="text-muted mb-4">Масири худро дар ҳавзаи фанновариҳои пешрафта ҳамроҳи омӯзишгоҳи NAVOVAR оғоз кунед.</p>
+                    <ul class="list-unstyled">
+                        <li class="mb-3 d-flex">
+                            <i class="fa-solid fa-location-dot text-primary me-3 fs-5 mt-1"></i>
+                            <span>Ҷумҳурии Тоҷикистон, 734025, шаҳри Душанбе, хиёбони Рӯдакӣ, 57</span>
+                        </li>
+                        <li class="mb-3 d-flex align-items-center">
+                            <i class="fa-solid fa-envelope text-primary me-3 fs-5"></i>
+                            <span>info@navovar.tj</span>
+                        </li>
+                        <li class="mb-3 d-flex align-items-center">
+                            <i class="fa-solid fa-phone text-primary me-3 fs-5"></i>
+                            <span>+992 (44) 600-11-11</span>
+                        </li>
+                    </ul>
+                </div>
+                <div class="col-lg-7">
+                    <form class="row g-3 p-4 bg-white rounded-4 border shadow-sm">
+                        <div class="col-md-6">
+                            <label class="form-label text-muted small fw-medium">Ном ва номи хонаводагӣ</label>
+                            <input type="text" class="form-control rounded-3" placeholder="Иван Иванов">
+                        </div>
+                        <div class="col-md-6">
+                            <label class="form-label text-muted small fw-medium">Телефон</label>
+                            <input type="tel" class="form-control rounded-3" placeholder="+992">
+                        </div>
+                        <div class="col-12">
+                            <label class="form-label text-muted small fw-medium">Соли таҳсилии мавриди назар</label>
+                            <select class="form-select rounded-3">
+                                <option selected>Интихоб кунед...</option>
+                                <option>Соли 1 (2026-2027): Асосҳои улуми компютер</option>
+                                <option>Соли 2 (2027-2028): Барноманависии Пайтон ва OOP</option>
+                                <option>Соли 3 (2028-2029): Ёдгирии мошин ва риёзиёти ҳуши маснуъӣ</option>
+                                <option>Соли 4 (2029-2030): Ёдгирии амиқ ва илуми дода</option>
+                            </select>
+                        </div>
+                        <div class="col-12">
+                            <button type="submit" class="btn btn-primary px-4 py-2 rounded-pill mt-2">Ирсоли дархост</button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Поварақ -->
+    <footer>
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-lg-5">
+                    <h5><i class="fa-solid fa-graduation-cap me-2 text-primary"></i>NAVOVAR.TJ</h5>
+                    <p class="small pe-lg-5">Муассисаи омӯзишии муштараки беруназмактабии насли ҷадид, ки ояндаи саноати рақамии (диҷиталии) Тоҷикистонро шакл медиҳад.</p>
+                </div>
+                <div class="col-md-6 col-lg-3">
+                    <h5>НОВБАР</h5>
+                    <ul class="list-unstyled small">
+                        <li><a href="#home">Саҳифаи аслӣ</a></li>
+                        <li><a href="#program">Барнома</a></li>
+                        <li><a href="#about">Дар бораи омӯзишгоҳ</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-4">
+                    <h5>Ҳамкорон</h5>
+                    <ul class="list-unstyled small">
+			<li><a href="#">Хадамоти алоқа назди Ҳукумати Ҷумҳурии Тоҷикистон</a></li>
+			<li><a href="#">Агентии инноватсия ва технологияҳои рақамии назди Президенти Ҷумҳурии Тоҷикистон"</a></li>
+                        <li><a href="http://ai.innovation.tj" target="_blank">Платформаи таълимӣ барои ёдгирии ҳуши маснуъӣ ва саводи рақамӣ барои ҳама.</a></li>
+                        <li><a href="https://cit.tj" target="_blank">Маркази технологияҳои иттилоотӣ (cit.tj)</a></li>
+                        <li><a href="https://ai.cit.tj" target="_blank">Портали Ҳуши маснуъӣ ва саводи рақамӣ барои ҳама (ai.cit.tj)</a></li>
+			Технологияҳои иттилоотӣ барои забони тоҷикӣ (termcom.tj)</a></li>
+                        <li><a href="https://www.termcom.tj"	
+                     </ul>
+                </div>
+            </div>
+            <div class="footer-bottom text-center text-md-start d-md-flex justify-content-between small">
+                <p class="mb-md-0">&copy; 2026 Муассисаи омӯзишии муштараки берун аз мактаб «Навовар». Тамоми ҳуқуқ маҳфуз аст.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap 5 JS Bundle -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

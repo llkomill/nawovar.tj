@@ -1,0 +1,430 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Образовательный портал по Искусственному интеллекту и цифровое образование для всех — NAVOVAR</title>
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Google Fonts & FontAwesome -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+<!-- Иконки флагов (flag-icons) -->
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/lipis/flag-icons@7.2.3/css/flag-icons.min.css"/>    
+<!-- Общие стили проекта -->
+    <link rel="stylesheet" href="../main.css">
+</head>
+<body>
+
+    <!-- Верхняя мини-панель -->
+    <div class="top-bar d-none d-md-block">
+        <div class="container d-flex justify-content-between align-items-center">
+            <div>
+                <span class="me-3"><i class="fa-solid fa-location-dot me-1 text-primary"></i> г. Душанбе, проспект Рудаки, 57</span>
+                <span><i class="fa-solid fa-phone me-1 text-primary"></i> +992 (44) 600-11-11</span>
+            </div>
+            <div>
+                <a href="#" class="me-3"><i class="fa-brands fa-telegram"></i></a>
+                <a href="#" class="me-3"><i class="fa-brands fa-facebook"></i></a>
+                <a href="#"><i class="fa-brands fa-instagram"></i></a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Навигация (Светлая шапка) -->
+    <nav class="navbar navbar-expand-lg navbar-light sticky-top">
+        <div class="container">
+            <a class="navbar-brand" href="#"><i class="fa-solid fa-graduation-cap me-2 text-primary"></i>NAVOVAR<span>.TJ</span></a>
+            
+            <div class="d-flex order-lg-3 gap-2 align-items-center">
+                <!-- Селектор языков -->
+                <div class="dropdown lang-selector">
+                    <button class="btn btn-lang dropdown-toggle" type="button" id="langDropdown" data-bs-toggle="dropdown" aria-expanded="false">
+                        <i class="fa-solid fa-globe me-1"></i> RU
+                    </button>
+                    <ul class="dropdown-menu dropdown-menu-end" aria-labelledby="langDropdown">
+                        <li><a class="dropdown-item" href="../index.html">Тоҷикӣ (TG)</a></li>
+                        <li><a class="dropdown-item" href="../fa/index.html">فارسی (FA)</a></li>
+                        <li><a class="dropdown-item" href="../ru/index.html">Русский (RU)</a></li>
+                        <li><a class="dropdown-item" href="../en/index.html">English (EN)</a></li>
+                    </ul>
+                </div>
+                
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavbar" aria-controls="mainNavbar" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+            </div>
+
+            <div class="collapse navbar-collapse order-lg-2" id="mainNavbar">
+                <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+                    <li class="nav-item"><a class="nav-link active" href="#home">Главная</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#program">Программа обучения</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#about">О школе</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contacts">Контакты</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Главный баннер (Hero) -->
+    <section id="home" class="hero-section">
+        <div class="container">
+            <div class="row align-items-center g-5">
+                <div class="col-lg-8">
+                    <span class="badge bg-primary-subtle text-primary border border-primary-subtle px-3 py-2 rounded-pill mb-3" style="font-weight:600;">Совместное внешкольное образовательное учреждение</span>
+                    <h1 class="hero-title">Обучение и использование современных информационных и телекоммуникационных технологий <span>НАВОВАР</span></h1>
+                    <p class="lead text-muted mb-4">
+                        Целевой четырехлетний курс (2026–2030 гг.) для учащихся 8-х классов общеобразовательных школ. Проводится жесткий конкурсный отбор. Дальнейшее обучение продолжают только успевающие ученики.
+                    </p>
+                    <div class="d-flex gap-3">
+                        <a href="register.html" class="btn btn-primary btn-lg px-4 rounded-pill"><i class="fa-solid fa-user-plus me-2"></i>Приём строго учащихся 8 класса (Тестирование)</a>
+						<a href="mentor.html" class="btn btn-outline-secondary btn-lg px-4 rounded-pill"><i class="fa-solid fa-chalkboard-user me-2"></i>Стать ментором</a>
+                    </div>
+                </div>
+                <div class="col-lg-4 text-center d-none d-lg-block">
+                    <i class="fa-solid fa-network-wired text-primary-emphasis" style="font-size: 11rem; opacity: 0.12;"></i>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Новая реформированная программа обучения -->
+    <section id="program" class="py-5 my-4">
+        <div class="container">
+            <div class="text-center mb-5">
+                <span class="badge bg-success-subtle text-success border border-success-subtle px-3 py-2 rounded-pill mb-2" style="font-weight:600;">
+                    <i class="fa-solid fa-robot me-1"></i> Сквозное использование ИИ-ассистента на каждом уроке
+                </span>
+                <h2 class="fw-bold">4-летняя фундаментальная программа «Технологии & IT»</h2>
+                <p class="text-muted max-width-700 mx-auto">
+                    Комплексная траектория для учащихся (базовый поток — 8 класс) на 2026–2030 годы. <br>
+                    <strong>График занятий:</strong> 3 раза в неделю с 15:00 до 17:00 для каждой группы.
+                </p>
+            </div>
+
+            <!-- Переключатели годов обучения (Bootstrap Tabs) -->
+            <ul class="nav nav-pills justify-content-center mb-4 gap-2" id="programTabs" role="tablist">
+                <li class="nav-item" role="presentation">
+                    <button class="nav-link active rounded-pill px-4" id="year1-tab" data-bs-toggle="tab" data-bs-target="#year1" type="button" role="tab">1 год (2026-2027)</button>
+                </li>
+                <li class="nav-item" role="presentation">
+                    <button class="nav-link rounded-pill px-4" id="year2-tab" data-bs-toggle="tab" data-bs-target="#year2" type="button" role="tab">2 год (2027-2028)</button>
+                </li>
+                <li class="nav-item" role="presentation">
+                    <button class="nav-link rounded-pill px-4" id="year3-tab" data-bs-toggle="tab" data-bs-target="#year3" type="button" role="tab">3 год (2028-2029)</button>
+                </li>
+                <li class="nav-item" role="presentation">
+                    <button class="nav-link rounded-pill px-4" id="year4-tab" data-bs-toggle="tab" data-bs-target="#year4" type="button" role="tab">4 год (2029-2030)</button>
+                </li>
+            </ul>
+
+            <!-- Контент вкладок -->
+            <div class="tab-content bg-white p-4 p-md-5 rounded-4 border shadow-sm" id="programTabsContent">
+                
+                <!-- 1 ГОД -->
+                <div class="tab-pane fade show active" id="year1" role="tabpanel">
+					<div class="row g-4 align-items-center">
+						<div class="col-lg-7">
+							<div class="d-flex align-items-center mb-3">
+								<div class="icon-box me-3 mb-0"><i class="fa-solid fa-desktop"></i></div>
+								<div>
+									<span class="text-primary small fw-bold">Уровень: Стартовый (Основы информатики для 5-11 классов)</span>
+									<h3 class="fw-bold h4 mb-0">Основы Информатики: от нуля до гуру</h3>
+								</div>
+							</div>
+							<p class="text-muted">
+								Фундаментальный старт в мир компьютерных наук. Изучение природы информации, систем счисления, принципов кодирования данных, а также архитектуры современных компьютеров и сетей.
+							</p>
+							
+							<div class="p-3 rounded-3 bg-light border-start border-primary border-3 my-3">
+								<small class="fw-bold d-block text-dark mb-1"><i class="fa-solid fa-microchip me-1 text-primary"></i> Роль ИИ-ассистента в 1-й год:</small>
+								<span class="small text-muted">Интерактивный суфлер. Помогает ученику переводить числа между системами счисления «на лету», объясняет таблицы кодировок и генерирует проверочные микро-тесты после каждой темы.</span>
+							</div>
+						</div>
+						<div class="col-lg-5">
+							<div class="list-group list-group-flush border rounded-3 bg-light">
+								<div class="list-group-item d-flex justify-content-between align-items-center bg-transparent">
+									<span><i class="fa-solid fa-circle-play me-2 text-primary small"></i>Информация, её виды и свойства</span>
+									<span class="badge bg-secondary rounded-pill">Разбито по часам</span>
+								</div>
+								<div class="list-group-item d-flex justify-content-between align-items-center bg-transparent">
+									<span><i class="fa-solid fa-circle-play me-2 text-primary small"></i>Системы счисления (Двоичная, восьмеричная, шестнадцатеричная)</span>
+									<span class="badge bg-secondary rounded-pill">Разбито по часам</span>
+								</div>
+								<div class="list-group-item d-flex justify-content-between align-items-center bg-transparent">
+									<span><i class="fa-solid fa-circle-play me-2 text-primary small"></i>Представление и кодирование текстовой, графической и звуковой информации</span>
+									<span class="badge bg-secondary rounded-pill">Разбито по часам</span>
+								</div>
+								<div class="list-group-item d-flex justify-content-between align-items-center bg-transparent">
+									<span><i class="fa-solid fa-circle-play me-2 text-primary small"></i>Логические основы ЭВМ, архитектура ПК и ОС</span>
+									<span class="badge bg-secondary rounded-pill">Разбито по часам</span>
+								</div>
+							</div>
+						</div>
+					</div>
+				</div>
+
+                <!-- 2 ГОД -->
+                <div class="tab-pane fade" id="year2" role="tabpanel">
+                    <div class="row g-4 align-items-center">
+                        <div class="col-lg-7">
+                            <div class="d-flex align-items-center mb-3">
+                                <div class="icon-box me-3 mb-0" style="background-color:rgba(245,158,11,0.08); color:#f59e0b;"><i class="fa-brands fa-python"></i></div>
+                                <div>
+                                    <span class="text-warning small fw-bold">Уровень: Инженерный (8 класс +)</span>
+                                    <h3 class="fw-bold h4 mb-0">Программирование и ООП на Python</h3>
+                                </div>
+                            </div>
+                            <p class="text-muted">Глубокое погружение в разработку программного обеспечения. Освоение структур данных, синтаксиса Python, парадигмы объектно-ориентированного программирования (ООП), работы с библиотеками и базами данных.</p>
+                            
+                            <div class="p-3 rounded-3 bg-light border-start border-warning border-3 my-3">
+                                <small class="fw-bold d-block text-dark mb-1"><i class="fa-solid fa-code-branch me-1 text-warning"></i> Роль ИИ-ассистента во 2-й год:</small>
+                                <span class="small text-muted">Виртуальный напарник по код-ревью (Code Review). Помогает находить баги, объясняет логические ошибки в коде и предлагает оптимизацию алгоритмов.</span>
+                            </div>
+                        </div>
+                        <div class="col-lg-5">
+                            <div class="list-group list-group-flush border rounded-3 bg-light">
+                                <div class="list-group-item d-flex justify-content-between align-items-center bg-transparent">
+                                    <span><i class="fa-solid fa-circle-play me-2 text-warning small"></i>Синтаксис & Структуры данных</span>
+                                    <span class="badge bg-secondary rounded-pill">Разбито по часам</span>
+                                </div>
+                                <div class="list-group-item d-flex justify-content-between align-items-center bg-transparent">
+                                    <span><i class="fa-solid fa-circle-play me-2 text-warning small"></i>Концепции ООП (Классы, объекты)</span>
+                                    <span class="badge bg-secondary rounded-pill">Разбито по часам</span>
+                                </div>
+                                <div class="list-group-item d-flex justify-content-between align-items-center bg-transparent">
+                                    <span><i class="fa-solid fa-circle-play me-2 text-warning small"></i>Разработка приложений</span>
+                                    <span class="badge bg-secondary rounded-pill">Разбито по часам</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 3 ГОД -->
+                <div class="tab-pane fade" id="year3" role="tabpanel">
+                    <div class="row g-4 align-items-center">
+                        <div class="col-lg-7">
+                            <div class="d-flex align-items-center mb-3">
+                                <div class="icon-box me-3 mb-0" style="background-color:rgba(16,185,129,0.08); color:var(--accent-color);"><i class="fa-solid fa-calculator"></i></div>
+                                <div>
+                                    <span class="text-success small fw-bold">Уровень: Научный</span>
+                                    <h3 class="fw-bold h4 mb-0">Машинное обучение и математика ИИ</h3>
+                                </div>
+                            </div>
+                            <p class="text-muted">Изучение математических основ ИИ: элементы линейной алгебры, теории вероятностей и математического анализа. Проектирование классических моделей машинного обучения (Machine Learning) и архитектур простых нейронных сетей.</p>
+                            
+                            <div class="p-3 rounded-3 bg-light border-start border-success border-3 my-3">
+                                <small class="fw-bold d-block text-dark mb-1"><i class="fa-solid fa-square-root-variable me-1 text-success"></i> Роль ИИ-ассистента в 3-й год:</small>
+                                <span class="small text-muted">Математический тренажер. Генерирует датасеты для обучения моделей, визуализирует многомерные пространства и функции потерь, объясняет сложные формулы.</span>
+                            </div>
+                        </div>
+                        <div class="col-lg-5">
+                            <div class="list-group list-group-flush border rounded-3 bg-light">
+                                <div class="list-group-item d-flex justify-content-between align-items-center bg-transparent">
+                                    <span><i class="fa-solid fa-circle-play me-2 text-success small"></i>Матанализ и Линейная алгебра</span>
+                                    <span class="badge bg-secondary rounded-pill">Разбито по часам</span>
+                                </div>
+                                <div class="list-group-item d-flex justify-content-between align-items-center bg-transparent">
+                                    <span><i class="fa-solid fa-circle-play me-2 text-success small"></i>Алгоритмы классического ML</span>
+                                    <span class="badge bg-secondary rounded-pill">Разбито по часам</span>
+                                </div>
+                                <div class="list-group-item d-flex justify-content-between align-items-center bg-transparent">
+                                    <span><i class="fa-solid fa-circle-play me-2 text-success small"></i>Теория нейронных сетей</span>
+                                    <span class="badge bg-secondary rounded-pill">Разбито по часам</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 4 ГОД -->
+                <div class="tab-pane fade" id="year4" role="tabpanel">
+                    <div class="row g-4 align-items-center">
+                        <div class="col-lg-7">
+                            <div class="d-flex align-items-center mb-3">
+                                <div class="icon-box me-3 mb-0" style="background-color:rgba(13,110,253,0.08); color:var(--primary-color);"><i class="fa-solid fa-brain"></i></div>
+                                <div>
+                                    <span class="text-primary small fw-bold">Уровень: Экспертный (Выпускной)</span>
+                                    <h3 class="fw-bold h4 mb-0">Глубокое обучение, Data Science и ИИ-практика</h3>
+                                </div>
+                            </div>
+                            <p class="text-muted">Проектирование сложных глубоких нейросетей (Deep Learning), компьютерное зрение, обработка естественного языка (NLP). Введение в науку о данных (Data Science). Финал года — защита итоговой практической работы по внедрению ИИ в реальный сектор.</p>
+                            
+                            <div class="p-3 rounded-3 bg-light border-start border-primary border-3 my-3">
+                                <small class="fw-bold d-block text-dark mb-1"><i class="fa-solid fa-graduation-cap me-1 text-primary"></i> Роль ИИ-ассистента в 4-й год:</small>
+                                <span class="small text-muted">Старший технический коллега (Senior Engineer). Помогает в архитектурном планировании дипломного проекта, оптимизации весов нейросетей и развертывании моделей.</span>
+                            </div>
+                        </div>
+                        <div class="col-lg-5">
+                            <div class="list-group list-group-flush border rounded-3 bg-light">
+                                <div class="list-group-item d-flex justify-content-between align-items-center bg-transparent">
+                                    <span><i class="fa-solid fa-circle-play me-2 text-primary small"></i>Глубокие нейросети (Deep Learning)</span>
+                                    <span class="badge bg-secondary rounded-pill">Разбито по часам</span>
+                                </div>
+                                <div class="list-group-item d-flex justify-content-between align-items-center bg-transparent">
+                                    <span><i class="fa-solid fa-circle-play me-2 text-primary small"></i>Анализ больших данных (Data Science)</span>
+                                    <span class="badge bg-secondary rounded-pill">Разбито по часам</span>
+                                </div>
+                                <div class="list-group-item d-flex justify-content-between align-items-center bg-transparent">
+                                    <span><i class="fa-solid fa-circle-play me-2 text-primary small"></i>Защита дипломного ИИ-проекта</span>
+                                    <span class="badge bg-success text-white rounded-pill">Финал</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- О школе / Положения Устава -->
+    <section id="about" class="py-5 bg-white border-top border-bottom">
+        <div class="container">
+            <div class="row g-5 align-items-center">
+                <div class="col-lg-6">
+                    <h2 class="fw-bold mb-4">Правовой статус учреждения</h2>
+                    <p class="text-muted mb-4">
+                        Совместное внешкольное образовательное учреждение информационных и коммуникационных технологий <strong>«НАВОВАР»</strong> создана при содействии и усилиях Службы связи при Правительстве Республики Таджикистан, ЗАО «Вавилон-Т» и гражданина Республики Таджикистан Шарипова Толиба Зарифовича (Толиб Рози). Деятельность полностью регламентирована законодательством Республики Таджикистан.
+                    </p>
+                    <div class="d-flex mb-3">
+                        <div class="text-primary me-3 fs-5"><i class="fa-solid fa-circle-check"></i></div>
+                        <div>
+                            <h5 class="fw-bold h6 mb-1">Государственные стандарты</h5>
+                            <p class="text-muted small mb-0">Полное соответствие Конституции РТ, Закону РТ «Об образовании» и иным нормативно-правовым актам.</p>
+                        </div>
+                    </div>
+                    <div class="d-flex mb-3">
+                        <div class="text-primary me-3 fs-5"><i class="fa-solid fa-circle-check"></i></div>
+                        <div>
+                            <h5 class="fw-bold h6 mb-1">Многоязычная среда</h5>
+                            <p class="text-muted small mb-0">Официальное наименование учреждения закреплено в Уставе на государственном (таджикском), русском и английском языках.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                    <div class="p-4 rounded-4" style="background-color: var(--light-bg); border: 1px solid #e2e8f0;">
+                        <h4 class="fw-bold h5 mb-3"><i class="fa-solid fa-building-shield text-primary me-2"></i>Выписка из Устава (Общие положения)</h4>
+                        <hr>
+                        <p class="small text-muted"><strong>Пункт 4:</strong> Учреждение является самостоятельным юридическим лицом, имеет обособленное имущество, самостоятельный баланс, расчетные счета в банках в национальной и иностранной валюте, круглую печать и штамп со своим наименованием.</p>
+                        <p class="small text-muted mb-0"><strong>Пункт 11:</strong> Учреждение имеет право организовывать и осуществлять бесплатное обучение для учащихся и молодых специалистов, а также запускать специализированные платные курсы.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+	<section class="py-5 bg-primary text-white position-relative overflow-hidden">
+    <div class="position-absolute top-0 start-0 w-100 h-100" style="opacity: 0.05; background-image: linear-gradient(rgba(255,255,255,0.1) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,0.1) 1px, transparent 1px); background-size: 20px 20px;"></div>
+    
+    <div class="container position-relative">
+        <div class="row align-items-center g-4">
+            <div class="col-lg-8 text-center text-lg-start">
+                <span class="badge bg-white text-primary px-3 py-2 rounded-pill mb-3 fw-bold">Формирование команды NAVOVAR</span>
+                <h3 class="fw-bold h2 mb-2">Приглашаем учителей и IT-менторов к сотрудничеству</h3>
+                <p class="mb-3 opacity-90 leading-relaxed">
+                    Вы эксперт в области информатики, программирования на Python, Data Science или искусственного интеллекта? Хотите принять участие в обучении нового поколения технологических лидеров Таджикистана по передовой программе? Подайте заявку в наш пул менторов.
+                </p>
+                <p class="mb-0 small opacity-90">
+                    <i class="fa-solid fa-calendar-check me-1"></i>
+                    <strong>Очная встреча менторов:</strong> каждые вторник и четверг,  15:00 — 17:00  г. Душанбе, 1-й проезд ул. Мирзо Турсунзаде, 8/1.
+                </p>
+            </div>
+            <div class="col-lg-4 text-center text-lg-end">
+                <a href="mentor.html" class="btn btn-light btn-lg px-5 py-3 rounded-pill fw-bold text-primary shadow">
+                    <i class="fa-solid fa-user-plus me-2"></i>Стать ментором
+                </a>
+            </div>
+        </div>
+    </div>
+</section>
+
+    <!-- Контакты -->
+    <section id="contacts" class="py-5 my-4">
+        <div class="container">
+            <div class="row g-5">
+                <div class="col-lg-5">
+                    <h2 class="fw-bold mb-4">Свяжитесь с нами</h2>
+                    <p class="text-muted mb-4">Начните свой путь в сфере высоких технологий вместе со школой NAVOVAR.</p>
+                    <ul class="list-unstyled">
+                        <li class="mb-3 d-flex">
+                            <i class="fa-solid fa-location-dot text-primary me-3 fs-5 mt-1"></i>
+                            <span>Республика Таджикистан, 734025, г. Душанбе, проспект Рудаки, 57</span>
+                        </li>
+                        <li class="mb-3 d-flex align-items-center">
+                            <i class="fa-solid fa-envelope text-primary me-3 fs-5"></i>
+                            <span>info@navovar.tj</span>
+                        </li>
+                        <li class="mb-3 d-flex align-items-center">
+                            <i class="fa-solid fa-phone text-primary me-3 fs-5"></i>
+                            <span>+992 (44) 600-11-11</span>
+                        </li>
+                    </ul>
+                </div>
+                <div class="col-lg-7">
+                    <form class="row g-3 p-4 bg-white rounded-4 border shadow-sm">
+                        <div class="col-md-6">
+                            <label class="form-label text-muted small fw-medium">Имя и Фамилия</label>
+                            <input type="text" class="form-control rounded-3" placeholder="Иван Иванов">
+                        </div>
+                        <div class="col-md-6">
+                            <label class="form-label text-muted small fw-medium">Телефон</label>
+                            <input type="tel" class="form-control rounded-3" placeholder="+992">
+                        </div>
+                        <div class="col-12">
+                            <label class="form-label text-muted small fw-medium">Интересующий год обучения</label>
+                            <select class="form-select rounded-3">
+                                <option selected>Выберите...</option>
+                                <option>1 год (2026-2027): Основы Информатики</option>
+                                <option>2 год (2027-2028): Программирование Python & ООП</option>
+                                <option>3 год (2028-2029): Машинное обучение и математика ИИ</option>
+                                <option>4 год (2029-2030): Глубокое обучение и Data Science</option>
+                            </select>
+                        </div>
+                        <div class="col-12">
+                            <button type="submit" class="btn btn-primary px-4 py-2 rounded-pill mt-2">Отправить заявку</button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Футер -->
+    <footer>
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-lg-5">
+                    <h5><i class="fa-solid fa-graduation-cap me-2 text-primary"></i>NAVOVAR.TJ</h5>
+                    <p class="small pe-lg-5">Совместное внешкольное образовательное учреждение нового поколения, формирующее будущее цифровой индустрии Таджикистана.</p>
+                </div>
+                <div class="col-md-6 col-lg-3">
+                    <h5>Навигация</h5>
+                    <ul class="list-unstyled small">
+                        <li><a href="#home">Главная</a></li>
+                        <li><a href="#program">Программа</a></li>
+                        <li><a href="#about">О школе</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-4">
+                    <h5>Партнеры</h5>
+                    <ul class="list-unstyled small">
+			<li><a href="#">Хадамоти алоқа назди Ҳукумати Ҷумҳурии Тоҷикистон</a></li>
+			<li><a href="#">ЧДММ "Вавилон-Т"</a></li>
+                        <li><a href="https://cit.tj" target="_blank">Маркази технологияҳои иттилоотӣ (cit.tj)</a></li>
+                        <li><a href="https://ai.cit.tj" 					target="_blank">Портали Ҳуши маснуъӣ ва саводи рақамӣ барои ҳама (ai.cit.tj)</a></li>
+			Технологияҳои иттилоотӣ барои забони тоҷикӣ (termcom.tj)</a></li>
+                        <li><a href="https://www.termcom.tj"	
+                     </ul>
+                </div>
+            </div>
+            <div class="footer-bottom text-center text-md-start d-md-flex justify-content-between small">
+                <p class="mb-md-0">&copy; 2026 Совместное внешкольное образовательное учреждение «НАВОВАР». Все права защищены.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap 5 JS Bundle -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

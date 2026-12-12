@@ -1,0 +1,429 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Educational Portal on Artificial Intelligence and Digital Education for All — NAVOVAR</title>
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Google Fonts & FontAwesome -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+<!-- Flag icons (flag-icons) -->
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/lipis/flag-icons@7.2.3/css/flag-icons.min.css"/>    
+<!-- Shared project styles -->
+    <link rel="stylesheet" href="../main.css">
+</head>
+<body>
+
+    <!-- Top mini-bar -->
+    <div class="top-bar d-none d-md-block">
+        <div class="container d-flex justify-content-between align-items-center">
+            <div>
+                <span class="me-3"><i class="fa-solid fa-location-dot me-1 text-primary"></i> Dushanbe, 57 Rudaki Avenue</span>
+                <span><i class="fa-solid fa-phone me-1 text-primary"></i> +992 (44) 600-11-11</span>
+            </div>
+            <div>
+                <a href="#" class="me-3"><i class="fa-brands fa-telegram"></i></a>
+                <a href="#" class="me-3"><i class="fa-brands fa-facebook"></i></a>
+                <a href="#"><i class="fa-brands fa-instagram"></i></a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Navigation (Light header) -->
+    <nav class="navbar navbar-expand-lg navbar-light sticky-top">
+        <div class="container">
+            <a class="navbar-brand" href="#"><i class="fa-solid fa-graduation-cap me-2 text-primary"></i>NAVOVAR<span>.TJ</span></a>
+            
+            <div class="d-flex order-lg-3 gap-2 align-items-center">
+                <!-- Language selector -->
+                <div class="dropdown lang-selector">
+                    <button class="btn btn-lang dropdown-toggle" type="button" id="langDropdown" data-bs-toggle="dropdown" aria-expanded="false">
+                        <i class="fa-solid fa-globe me-1"></i> EN
+                    </button>
+                    <ul class="dropdown-menu dropdown-menu-end" aria-labelledby="langDropdown">
+                        <li><a class="dropdown-item" href="../index.html">Тоҷикӣ (TG)</a></li>
+                        <li><a class="dropdown-item" href="../fa/index.html">فارسی (FA)</a></li>
+                        <li><a class="dropdown-item" href="../ru/index.html">Русский (RU)</a></li>
+                        <li><a class="dropdown-item" href="../en/index.html">English (EN)</a></li>
+                    </ul>
+                </div>
+                
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavbar" aria-controls="mainNavbar" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+            </div>
+
+            <div class="collapse navbar-collapse order-lg-2" id="mainNavbar">
+                <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+                    <li class="nav-item"><a class="nav-link active" href="#home">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#program">Curriculum</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#about">About the School</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contacts">Contacts</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Banner (Hero) -->
+    <section id="home" class="hero-section">
+        <div class="container">
+            <div class="row align-items-center g-5">
+                <div class="col-lg-8">
+                    <span class="badge bg-primary-subtle text-primary border border-primary-subtle px-3 py-2 rounded-pill mb-3" style="font-weight:600;">Joint Extracurricular Educational Institution</span>
+                    <h1 class="hero-title">Training and Use of Modern Information and Telecommunication Technologies <span>NAVOVAR</span></h1>
+                    <p class="lead text-muted mb-4">
+                        Targeted four-year course (2026–2030) for 8th-grade students of general education schools. A strict competitive selection is conducted. Only high-achieving students continue further studies.
+                    </p>
+                    <div class="d-flex gap-3">
+                        <a href="register.html" class="btn btn-primary btn-lg px-4 rounded-pill"><i class="fa-solid fa-user-plus me-2"></i>Admission strictly for 8th-grade students (Testing)</a>
+						<a href="mentor.html" class="btn btn-outline-secondary btn-lg px-4 rounded-pill"><i class="fa-solid fa-chalkboard-user me-2"></i>Become a Mentor</a>
+                    </div>
+                </div>
+                <div class="col-lg-4 text-center d-none d-lg-block">
+                    <i class="fa-solid fa-network-wired text-primary-emphasis" style="font-size: 11rem; opacity: 0.12;"></i>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- New Reformed Curriculum -->
+    <section id="program" class="py-5 my-4">
+        <div class="container">
+            <div class="text-center mb-5">
+                <span class="badge bg-success-subtle text-success border border-success-subtle px-3 py-2 rounded-pill mb-2" style="font-weight:600;">
+                    <i class="fa-solid fa-robot me-1"></i> End-to-end use of an AI assistant in every lesson
+                </span>
+                <h2 class="fw-bold">4-Year Fundamental Program «Technologies & IT»</h2>
+                <p class="text-muted max-width-700 mx-auto">
+                    Comprehensive trajectory for students (base cohort — 8th grade) for 2026–2030. <br>
+                    <strong>Class schedule:</strong> 3 times a week from 15:00 to 17:00 for each group.
+                </p>
+            </div>
+
+            <!-- Study Year Switchers (Bootstrap Tabs) -->
+            <ul class="nav nav-pills justify-content-center mb-4 gap-2" id="programTabs" role="tablist">
+                <li class="nav-item" role="presentation">
+                    <button class="nav-link active rounded-pill px-4" id="year1-tab" data-bs-toggle="tab" data-bs-target="#year1" type="button" role="tab">Year 1 (2026-2027)</button>
+                </li>
+                <li class="nav-item" role="presentation">
+                    <button class="nav-link rounded-pill px-4" id="year2-tab" data-bs-toggle="tab" data-bs-target="#year2" type="button" role="tab">Year 2 (2027-2028)</button>
+                </li>
+                <li class="nav-item" role="presentation">
+                    <button class="nav-link rounded-pill px-4" id="year3-tab" data-bs-toggle="tab" data-bs-target="#year3" type="button" role="tab">Year 3 (2028-2029)</button>
+                </li>
+                <li class="nav-item" role="presentation">
+                    <button class="nav-link rounded-pill px-4" id="year4-tab" data-bs-toggle="tab" data-bs-target="#year4" type="button" role="tab">Year 4 (2029-2030)</button>
+                </li>
+            </ul>
+
+            <!-- Tab Content -->
+            <div class="tab-content bg-white p-4 p-md-5 rounded-4 border shadow-sm" id="programTabsContent">
+                
+                <!-- YEAR 1 -->
+                <div class="tab-pane fade show active" id="year1" role="tabpanel">
+					<div class="row g-4 align-items-center">
+						<div class="col-lg-7">
+							<div class="d-flex align-items-center mb-3">
+								<div class="icon-box me-3 mb-0"><i class="fa-solid fa-desktop"></i></div>
+								<div>
+									<span class="text-primary small fw-bold">Level: Starter (Fundamentals of Computer Science for Grades 5-11)</span>
+									<h3 class="fw-bold h4 mb-0">Fundamentals of Computer Science: from zero to guru</h3>
+								</div>
+							</div>
+							<p class="text-muted">
+								A foundational start in the world of computer science. Studying the nature of information, number systems, principles of data encoding, as well as the architecture of modern computers and networks.
+							</p>
+							
+							<div class="p-3 rounded-3 bg-light border-start border-primary border-3 my-3">
+								<small class="fw-bold d-block text-dark mb-1"><i class="fa-solid fa-microchip me-1 text-primary"></i> Role of the AI assistant in Year 1:</small>
+								<span class="small text-muted">Interactive prompter. Helps a student convert numbers between number systems "on the fly", explains encoding tables, and generates verification micro-tests after each topic.</span>
+							</div>
+						</div>
+						<div class="col-lg-5">
+							<div class="list-group list-group-flush border rounded-3 bg-light">
+								<div class="list-group-item d-flex justify-content-between align-items-center bg-transparent">
+									<span><i class="fa-solid fa-circle-play me-2 text-primary small"></i>Information, its types and properties</span>
+									<span class="badge bg-secondary rounded-pill">Broken down by hours</span>
+								</div>
+								<div class="list-group-item d-flex justify-content-between align-items-center bg-transparent">
+									<span><i class="fa-solid fa-circle-play me-2 text-primary small"></i>Number systems (Binary, octal, hexadecimal)</span>
+									<span class="badge bg-secondary rounded-pill">Broken down by hours</span>
+								</div>
+								<div class="list-group-item d-flex justify-content-between align-items-center bg-transparent">
+									<span><i class="fa-solid fa-circle-play me-2 text-primary small"></i>Representation and encoding of text, graphic, and audio information</span>
+									<span class="badge bg-secondary rounded-pill">Broken down by hours</span>
+								</div>
+								<div class="list-group-item d-flex justify-content-between align-items-center bg-transparent">
+									<span><i class="fa-solid fa-circle-play me-2 text-primary small"></i>Logical foundations of computers, PC architecture and OS</span>
+									<span class="badge bg-secondary rounded-pill">Broken down by hours</span>
+								</div>
+							</div>
+						</div>
+					</div>
+				</div>
+
+                <!-- YEAR 2 -->
+                <div class="tab-pane fade" id="year2" role="tabpanel">
+                    <div class="row g-4 align-items-center">
+                        <div class="col-lg-7">
+                            <div class="d-flex align-items-center mb-3">
+                                <div class="icon-box me-3 mb-0" style="background-color:rgba(245,158,11,0.08); color:#f59e0b;"><i class="fa-brands fa-python"></i></div>
+                                <div>
+                                    <span class="text-warning small fw-bold">Level: Engineering (8th grade +)</span>
+                                    <h3 class="fw-bold h4 mb-0">Programming and OOP in Python</h3>
+                                </div>
+                            </div>
+                            <p class="text-muted">Deep immersion into software development. Mastering data structures, Python syntax, the object-oriented programming (OOP) paradigm, working with libraries and databases.</p>
+                            
+                            <div class="p-3 rounded-3 bg-light border-start border-warning border-3 my-3">
+                                <small class="fw-bold d-block text-dark mb-1"><i class="fa-solid fa-code-branch me-1 text-warning"></i> Role of the AI assistant in Year 2:</small>
+                                <span class="small text-muted">Virtual Code Review partner. Helps find bugs, explains logical errors in code, and suggests algorithm optimizations.</span>
+                            </div>
+                        </div>
+                        <div class="col-lg-5">
+                            <div class="list-group list-group-flush border rounded-3 bg-light">
+                                <div class="list-group-item d-flex justify-content-between align-items-center bg-transparent">
+                                    <span><i class="fa-solid fa-circle-play me-2 text-warning small"></i>Syntax & Data Structures</span>
+                                    <span class="badge bg-secondary rounded-pill">Broken down by hours</span>
+                                </div>
+                                <div class="list-group-item d-flex justify-content-between align-items-center bg-transparent">
+                                    <span><i class="fa-solid fa-circle-play me-2 text-warning small"></i>OOP Concepts (Classes, objects)</span>
+                                    <span class="badge bg-secondary rounded-pill">Broken down by hours</span>
+                                </div>
+                                <div class="list-group-item d-flex justify-content-between align-items-center bg-transparent">
+                                    <span><i class="fa-solid fa-circle-play me-2 text-warning small"></i>Application Development</span>
+                                    <span class="badge bg-secondary rounded-pill">Broken down by hours</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- YEAR 3 -->
+                <div class="tab-pane fade" id="year3" role="tabpanel">
+                    <div class="row g-4 align-items-center">
+                        <div class="col-lg-7">
+                            <div class="d-flex align-items-center mb-3">
+                                <div class="icon-box me-3 mb-0" style="background-color:rgba(16,185,129,0.08); color:var(--accent-color);"><i class="fa-solid fa-calculator"></i></div>
+                                <div>
+                                    <span class="text-success small fw-bold">Level: Scientific</span>
+                                    <h3 class="fw-bold h4 mb-0">Machine Learning and Mathematics of AI</h3>
+                                </div>
+                            </div>
+                            <p class="text-muted">Studying the mathematical foundations of AI: elements of linear algebra, probability theory, and mathematical analysis. Designing classical Machine Learning models and architectures of simple neural networks.</p>
+                            
+                            <div class="p-3 rounded-3 bg-light border-start border-success border-3 my-3">
+                                <small class="fw-bold d-block text-dark mb-1"><i class="fa-solid fa-square-root-variable me-1 text-success"></i> Role of the AI assistant in Year 3:</small>
+                                <span class="small text-muted">Mathematical trainer. Generates datasets for training models, visualizes multidimensional spaces and loss functions, and explains complex formulas.</span>
+                            </div>
+                        </div>
+                        <div class="col-lg-5">
+                            <div class="list-group list-group-flush border rounded-3 bg-light">
+                                <div class="list-group-item d-flex justify-content-between align-items-center bg-transparent">
+                                    <span><i class="fa-solid fa-circle-play me-2 text-success small"></i>Mathematical Analysis and Linear Algebra</span>
+                                    <span class="badge bg-secondary rounded-pill">Broken down by hours</span>
+                                </div>
+                                <div class="list-group-item d-flex justify-content-between align-items-center bg-transparent">
+                                    <span><i class="fa-solid fa-circle-play me-2 text-success small"></i>Classical ML Algorithms</span>
+                                    <span class="badge bg-secondary rounded-pill">Broken down by hours</span>
+                                </div>
+                                <div class="list-group-item d-flex justify-content-between align-items-center bg-transparent">
+                                    <span><i class="fa-solid fa-circle-play me-2 text-success small"></i>Neural Network Theory</span>
+                                    <span class="badge bg-secondary rounded-pill">Broken down by hours</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- YEAR 4 -->
+                <div class="tab-pane fade" id="year4" role="tabpanel">
+                    <div class="row g-4 align-items-center">
+                        <div class="col-lg-7">
+                            <div class="d-flex align-items-center mb-3">
+                                <div class="icon-box me-3 mb-0" style="background-color:rgba(13,110,253,0.08); color:var(--primary-color);"><i class="fa-solid fa-brain"></i></div>
+                                <div>
+                                    <span class="text-primary small fw-bold">Level: Expert (Graduation)</span>
+                                    <h3 class="fw-bold h4 mb-0">Deep Learning, Data Science and AI Practice</h3>
+                                </div>
+                            </div>
+                            <p class="text-muted">Designing complex Deep Learning neural networks, computer vision, natural language processing (NLP). Introduction to Data Science. End of year — defense of the final practical project on implementing AI in the real sector.</p>
+                            
+                            <div class="p-3 rounded-3 bg-light border-start border-primary border-3 my-3">
+                                <small class="fw-bold d-block text-dark mb-1"><i class="fa-solid fa-graduation-cap me-1 text-primary"></i> Role of the AI assistant in Year 4:</small>
+                                <span class="small text-muted">Senior technical colleague (Senior Engineer). Assists in architectural planning of the diploma project, optimizing neural network weights, and deploying models.</span>
+                            </div>
+                        </div>
+                        <div class="col-lg-5">
+                            <div class="list-group list-group-flush border rounded-3 bg-light">
+                                <div class="list-group-item d-flex justify-content-between align-items-center bg-transparent">
+                                    <span><i class="fa-solid fa-circle-play me-2 text-primary small"></i>Deep Neural Networks (Deep Learning)</span>
+                                    <span class="badge bg-secondary rounded-pill">Broken down by hours</span>
+                                </div>
+                                <div class="list-group-item d-flex justify-content-between align-items-center bg-transparent">
+                                    <span><i class="fa-solid fa-circle-play me-2 text-primary small"></i>Big Data Analytics (Data Science)</span>
+                                    <span class="badge bg-secondary rounded-pill">Broken down by hours</span>
+                                </div>
+                                <div class="list-group-item d-flex justify-content-between align-items-center bg-transparent">
+                                    <span><i class="fa-solid fa-circle-play me-2 text-primary small"></i>Defense of AI Diploma Project</span>
+                                    <span class="badge bg-success text-white rounded-pill">Finale</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About the School / Charter Provisions -->
+    <section id="about" class="py-5 bg-white border-top border-bottom">
+        <div class="container">
+            <div class="row g-5 align-items-center">
+                <div class="col-lg-6">
+                    <h2 class="fw-bold mb-4">Legal Status of the Institution</h2>
+                    <p class="text-muted mb-4">
+                        The Joint Extracurricular Educational Institution of Information and Communication Technologies <strong>«NAVOVAR»</strong> was established with the assistance and efforts of the Communications Service under the Government of the Republic of Tajikistan, CJSC «Babilon-T», and citizen of the Republic of Tajikistan Sharipov Tolib Zarifovich (Tolib Rozi). Its activities are fully regulated by the legislation of the Republic of Tajikistan.
+                    </p>
+                    <div class="d-flex mb-3">
+                        <div class="text-primary me-3 fs-5"><i class="fa-solid fa-circle-check"></i></div>
+                        <div>
+                            <h5 class="fw-bold h6 mb-1">State Standards</h5>
+                            <p class="text-muted small mb-0">Full compliance with the Constitution of the RT, the Law of the RT «On Education», and other normative legal acts.</p>
+                        </div>
+                    </div>
+                    <div class="d-flex mb-3">
+                        <div class="text-primary me-3 fs-5"><i class="fa-solid fa-circle-check"></i></div>
+                        <div>
+                            <h5 class="fw-bold h6 mb-1">Multilingual Environment</h5>
+                            <p class="text-muted small mb-0">The official name of the institution is enshrined in the Charter in the state (Tajik), Russian, and English languages.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                    <div class="p-4 rounded-4" style="background-color: var(--light-bg); border: 1px solid #e2e8f0;">
+                        <h4 class="fw-bold h5 mb-3"><i class="fa-solid fa-building-shield text-primary me-2"></i>Excerpt from the Charter (General Provisions)</h4>
+                        <hr>
+                        <p class="small text-muted"><strong>Clause 4:</strong> The Institution is an independent legal entity, possesses separate property, an independent balance sheet, bank accounts in national and foreign currency, a round seal, and a stamp bearing its name.</p>
+                        <p class="small text-muted mb-0"><strong>Clause 11:</strong> The Institution has the right to organize and conduct free training for students and young specialists, as well as launch specialized paid courses.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+	<section class="py-5 bg-primary text-white position-relative overflow-hidden">
+    <div class="position-absolute top-0 start-0 w-100 h-100" style="opacity: 0.05; background-image: linear-gradient(rgba(255,255,255,0.1) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,0.1) 1px, transparent 1px); background-size: 20px 20px;"></div>
+    
+    <div class="container position-relative">
+        <div class="row align-items-center g-4">
+            <div class="col-lg-8 text-center text-lg-start">
+                <span class="badge bg-white text-primary px-3 py-2 rounded-pill mb-3 fw-bold">Building the NAVOVAR Team</span>
+                <h3 class="fw-bold h2 mb-2">We invite teachers and IT mentors to collaborate</h3>
+                <p class="mb-3 opacity-90 leading-relaxed">
+                    Are you an expert in computer science, Python programming, Data Science, or artificial intelligence? Do you want to take part in training a new generation of technology leaders of Tajikistan under an advanced program? Submit an application to our mentor pool.
+                </p>
+                <p class="mb-0 small opacity-90">
+                    <i class="fa-solid fa-calendar-check me-1"></i>
+                    <strong>In-person mentor meeting:</strong> every Tuesday and Thursday, 15:00 – 17:00; Dushanbe, 8/1 Mirzo Tursunzade St., 1st Passage.
+                </p>
+            </div>
+            <div class="col-lg-4 text-center text-lg-end">
+                <a href="mentor.html" class="btn btn-light btn-lg px-5 py-3 rounded-pill fw-bold text-primary shadow">
+                    <i class="fa-solid fa-user-plus me-2"></i>Become a Mentor
+                </a>
+            </div>
+        </div>
+    </div>
+</section>
+
+    <!-- Contacts -->
+    <section id="contacts" class="py-5 my-4">
+        <div class="container">
+            <div class="row g-5">
+                <div class="col-lg-5">
+                    <h2 class="fw-bold mb-4">Contact Us</h2>
+                    <p class="text-muted mb-4">Start your journey in high technology together with the NAVOVAR school.</p>
+                    <ul class="list-unstyled">
+                        <li class="mb-3 d-flex">
+                            <i class="fa-solid fa-location-dot text-primary me-3 fs-5 mt-1"></i>
+                            <span>Republic of Tajikistan, 734025, Dushanbe, 57 Rudaki Avenue</span>
+                        </li>
+                        <li class="mb-3 d-flex align-items-center">
+                            <i class="fa-solid fa-envelope text-primary me-3 fs-5"></i>
+                            <span>info@navovar.tj</span>
+                        </li>
+                        <li class="mb-3 d-flex align-items-center">
+                            <i class="fa-solid fa-phone text-primary me-3 fs-5"></i>
+                            <span>+992 (44) 600-11-11</span>
+                        </li>
+                    </ul>
+                </div>
+                <div class="col-lg-7">
+                    <form class="row g-3 p-4 bg-white rounded-4 border shadow-sm">
+                        <div class="col-md-6">
+                            <label class="form-label text-muted small fw-medium">First and Last Name</label>
+                            <input type="text" class="form-control rounded-3" placeholder="Ivan Ivanov">
+                        </div>
+                        <div class="col-md-6">
+                            <label class="form-label text-muted small fw-medium">Phone</label>
+                            <input type="tel" class="form-control rounded-3" placeholder="+992">
+                        </div>
+                        <div class="col-12">
+                            <label class="form-label text-muted small fw-medium">Year of study of interest</label>
+                            <select class="form-select rounded-3">
+                                <option selected>Choose...</option>
+                                <option>Year 1 (2026-2027): Fundamentals of Computer Science</option>
+                                <option>Year 2 (2027-2028): Python Programming & OOP</option>
+                                <option>Year 3 (2028-2029): Machine Learning and Mathematics of AI</option>
+                                <option>Year 4 (2029-2030): Deep Learning and Data Science</option>
+                            </select>
+                        </div>
+                        <div class="col-12">
+                            <button type="submit" class="btn btn-primary px-4 py-2 rounded-pill mt-2">Submit Application</button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-lg-5">
+                    <h5><i class="fa-solid fa-graduation-cap me-2 text-primary"></i>NAVOVAR.TJ</h5>
+                    <p class="small pe-lg-5">A joint extracurricular educational institution of a new generation, shaping the future of Tajikistan's digital industry.</p>
+                </div>
+                <div class="col-md-6 col-lg-3">
+                    <h5>Navigation</h5>
+                    <ul class="list-unstyled small">
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#program">Program</a></li>
+                        <li><a href="#about">About the School</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-4">
+                    <h5>Partners</h5>
+                    <ul class="list-unstyled small">
+			<li><a href="#">Хадамоти алоқа назди Ҳукумати Ҷумҳурии Тоҷикистон</a></li>
+			<li><a href="#">ЧДММ "Вавилон-Т"</a></li>
+                        <li><a href="https://cit.tj" target="_blank">Маркази технологияҳои иттилоотӣ (cit.tj)</a></li>
+                        <li><a href="https://ai.cit.tj" 					target="_blank">Портали Ҳуши маснуъӣ ва саводи рақамӣ барои ҳама (ai.cit.tj)</a></li>
+			Технологияҳои иттилоотӣ барои забони тоҷикӣ (termcom.tj)</a></li>
+                        <li><a href="https://www.termcom.tj"	
+                     </ul>
+                </div>
+            </div>
+            <div class="footer-bottom text-center text-md-start d-md-flex justify-content-between small">
+                <p class="mb-md-0">&copy; 2026 Joint Extracurricular Educational Institution «NAVOVAR». All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap 5 JS Bundle -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

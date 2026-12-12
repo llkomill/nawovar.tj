@@ -1,0 +1,174 @@
+3) <!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ثبت‌نام متقاضیان کلاس هشتم — NAVOVAR</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="../main.css">
+</head>
+<body class="bg-light">
+
+    <div class="container py-5">
+        <div class="row justify-content-center">
+            <div class="col-lg-8">
+                
+                <div class="text-center mb-4">
+                    <a href="index.html" class="navbar-brand fs-3 text-dark text-decoration-none fw-bold">
+                        <i class="fa-solid fa-graduation-cap text-primary me-2"></i>NAVOVAR<span>.TJ</span>
+                    </a>
+                </div>
+
+                <div class="bg-white p-4 p-md-5 rounded-4 border shadow-sm mb-4">
+                    <div class="d-flex align-items-center mb-3">
+                        <div class="icon-box me-3 mb-0" style="background-color: rgba(13, 110, 253, 0.08); color: var(--primary-color);">
+                            <i class="fa-solid fa-user-shield"></i>
+                        </div>
+                        <div>
+                            <span class="text-primary small fw-bold">کمپین پذیرش ۲۰۲۶</span>
+                            <h2 class="fw-bold h3 text-dark mb-0">جذب هدفمند دانش‌آموزان کلاس هشتم</h2>
+                        </div>
+                    </div>
+                    
+                    <p class="text-muted leading-relaxed mb-3">
+                        مؤسسه آموزشی NAVOVAR آغاز ثبت‌نام متقاضیان را برای برنامه منحصربه‌فرد ۴ ساله رشد پیشگام «فناوری‌ها و IT» (دوره تحصیلی: ۲۰۲۶–۲۰۳۰) اعلام می‌نماید. 
+                    </p>
+
+                    <div class="p-3 rounded-3 bg-light border-start border-danger border-3 my-3">
+                        <small class="fw-bold d-block text-danger mb-1"><i class="fa-solid fa-triangle-exclamation me-1"></i> معیارهای انتخاب و شرایط حفظ ظرفیت:</small>
+                        <ul class="small text-muted ps-3 mb-0">
+                            <li><strong>محدودیت سنی:</strong> درخواست‌ها <span class="text-dark fw-bold">صرفاً از دانش‌آموزان کلاس هشتم</span> مدارس آموزش عمومی پذیرفته می‌شود.</li>
+                            <li><strong>فیلتر ورودی:</strong> پذیرش نهایی تنها بر اساس نتایج آزمون اجباری منطق ریاضی و سواد اولیه کامپیوتر صورت می‌گیرد.</li>
+                            <li><strong>شرط تحصیل (۴ سال):</strong> دوره کامل برای ۴ سال برنامه ریزی شده است، اما انتقال به هر سال تحصیلی بعدی <span class="text-dark fw-bold">انحصاراً برای دانش‌آموزان موفق</span> بر اساس آزمون‌های سالانه و پروژه‌های عملی انجام می‌شود.</li>
+                        </ul>
+                    </div>
+
+                    <p class="text-muted small mb-0">
+                        <i class="fa-solid fa-clock me-1 text-primary"></i> <strong>برنامه کلاس‌ها:</strong> ۳ بار در هفته از ساعت ۱۵:۰۰ الی ۱۷:۰۰ (برنامه روزهای هفته برای هر گروه به صورت اختصاصی تنظیم می‌شود).
+                    </p>
+                </div>
+
+                <div class="bg-white p-4 p-md-5 rounded-4 border shadow-sm">
+                    <h4 class="fw-bold h5 mb-4"><i class="fa-solid fa-id-card text-success me-2"></i>ارسال درخواست برای آزمون ورودی</h4>
+
+                    <div id="formAlert" class="alert d-none" role="alert"></div>
+                    
+                    <form id="studentForm" class="row g-3" novalidate>
+                        
+                        <div class="col-12"><h6 class="fw-bold text-secondary border-bottom pb-2 mb-3">اطلاعات متقاضی</h6></div>
+                        
+                        <div class="col-md-6">
+                            <label class="form-label text-muted small fw-medium">نام خانوادگی <span class="text-danger">*</span></label>
+                            <input type="text" name="lastName" class="form-control rounded-3" placeholder="مثال: رحیم‌زاده" required>
+                        </div>
+                        
+                        <div class="col-md-6">
+                            <label class="form-label text-muted small fw-medium">نام <span class="text-danger">*</span></label>
+                            <input type="text" name="firstName" class="form-control rounded-3" placeholder="مثال: انوشیروان" required>
+                        </div>
+
+                        <div class="col-md-6">
+                            <label class="form-label text-muted small fw-medium">مؤسسه آموزشی عمومی <span class="text-danger">*</span></label>
+                            <input type="text" name="schoolNumber" class="form-control rounded-3" placeholder="مثال: دبیرستان شماره ۱ یا مدرسه شماره ۱۵" required>
+                        </div>
+
+                        <div class="col-md-6">
+                            <label class="form-label text-muted small fw-medium">کلاس تحصیلی فعلی <span class="text-danger">*</span></label>
+                            <select name="currentClass" class="form-select rounded-3 text-dark fw-bold" style="background-color: rgba(13, 110, 253, 0.04);" required>
+                                <option value="8" selected>کلاس هشتم (پذیرش هدفمند)</option>
+                            </select>
+                            <div class="form-text text-primary x-small">پذیرش در این دوره فقط برای دانش‌آموزان کلاس هشتم باز است.</div>
+                        </div>
+
+                        <div class="col-12">
+                            <label class="form-label text-muted small fw-medium">تلفن همراه دانش‌آموز <span class="text-secondary">(در صورت وجود)</span></label>
+                            <div class="input-group">
+                                <span class="input-group-text bg-light rounded-start-3">+992</span>
+                                <input type="tel" name="phone" class="form-control rounded-end-3" placeholder="900000000" pattern="[0-9]{9}" title="شماره ۹ رقمی تلفن دانش‌آموز را وارد کنید">
+                            </div>
+                        </div>
+
+                        <div class="col-12 pt-3"><h6 class="fw-bold text-secondary border-bottom pb-2 mb-3">اطلاعات تماس والدین / نمایندگان قانونی</h6></div>
+
+                        <div class="col-12">
+                            <label class="form-label text-muted small fw-medium">شماره تلفن همراه یکی از والدین <span class="text-danger">*</span></label>
+                            <div class="input-group">
+                                <span class="input-group-text bg-light rounded-start-3">+992</span>
+                                <input type="tel" name="parentPhone" class="form-control rounded-end-3" placeholder="935000000" pattern="[0-9]{9}" title="شماره ۹ رقمی تلفن یکی از والدین را وارد کنید" required>
+                            </div>
+                            <div class="form-text small text-muted">یک پیامک حاوی تاریخ، زمان و آدرس دقیق محل برگزاری آزمون منطق به این شماره ارسال خواهد شد.</div>
+                        </div>
+
+                        <div class="col-12 pt-3">
+                            <button type="submit" id="submitBtn" class="btn btn-primary w-100 py-2.5 rounded-pill fw-bold shadow">
+                                <i class="fa-solid fa-file-signature me-2"></i>ثبت‌نام برای آزمون ورودی
+                            </button>
+                        </div>
+                    </form>
+                    
+                </div>
+
+                <div class="text-center mt-4">
+                    <a href="index.html" class="text-muted small text-decoration-none"><i class="fa-solid fa-arrow-left me-1"></i> بازگشت به صفحه اصلی</a>
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+      (function () {
+        const form = document.getElementById('studentForm');
+        const alertEl = document.getElementById('formAlert');
+        const submitBtn = document.getElementById('submitBtn');
+
+        function showAlert(type, message) {
+          alertEl.className = 'alert alert-' + type;
+          alertEl.textContent = message;
+          alertEl.classList.remove('d-none');
+          alertEl.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+        }
+
+        form.addEventListener('submit', async function (e) {
+          e.preventDefault();
+          alertEl.classList.add('d-none');
+
+          if (!form.checkValidity()) {
+            form.reportValidity();
+            return;
+          }
+
+          const payload = Object.fromEntries(new FormData(form).entries());
+
+          submitBtn.disabled = true;
+          submitBtn.innerHTML = '<span class="spinner-border spinner-border-sm me-2"></span>در حال ارسال…';
+
+          try {
+            const res = await fetch('/api/students', {
+              method: 'POST',
+              headers: { 'Content-Type': 'application/json' },
+              body: JSON.stringify(payload),
+            });
+            const data = await res.json();
+
+            if (!res.ok || !data.success) {
+              throw new Error(data.message || 'ارسال درخواست با خطا مواجه شد');
+            }
+
+            showAlert('success', data.message);
+            form.reset();
+            form.currentClass.value = '8';
+          } catch (err) {
+            showAlert('danger', err.message || 'خطای شبکه. دوباره تلاش کنید.');
+          } finally {
+            submitBtn.disabled = false;
+            submitBtn.innerHTML = '<i class="fa-solid fa-file-signature me-2"></i>ثبت‌نام برای آزمون ورودی';
+          }
+        });
+      })();
+    </script>
+</body>
+</html>

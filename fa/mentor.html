@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>منتور شوید — NAVOVAR</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="../main.css">
+</head>
+<body class="bg-light">
+
+    <div class="container py-5">
+        <div class="row justify-content-center">
+            <div class="col-lg-8">
+
+                <div class="text-center mb-4">
+                    <a href="index.html" class="navbar-brand fs-3 text-dark text-decoration-none fw-bold">
+                        <i class="fa-solid fa-graduation-cap text-primary me-2"></i>NAVOVAR<span>.TJ</span>
+                    </a>
+                </div>
+
+                <div class="bg-white p-4 p-md-5 rounded-4 border shadow-sm mb-4">
+                    <div class="d-flex align-items-center mb-3">
+                        <div class="icon-box me-3 mb-0" style="background-color: rgba(16, 185, 129, 0.08); color: var(--accent-color);">
+                            <i class="fa-solid fa-chalkboard-user"></i>
+                        </div>
+                        <div>
+                            <span class="text-success small fw-bold">تشکیل تیم</span>
+                            <h2 class="fw-bold h3 text-dark mb-0">ثبت‌نام منتور NAVOVAR</h2>
+                        </div>
+                    </div>
+
+                    <p class="text-muted mb-3">
+                        ما از متخصصان علوم کامپیوتر، پایتون، دیتا ساینس (Data Science)، یادگیری ماشین و زمینه‌های مرتبط 
+                        دعوت می‌کنیم تا به برنامه ۴ ساله «فناوری و IT» (۲۰۲۶–۲۰۳۰) بپیوندند.
+                    </p>
+
+                    <div class="p-3 rounded-3 bg-light border-start border-warning border-3 mb-0">
+                        <small class="fw-bold d-block text-dark mb-2"><i class="fa-solid fa-calendar-check me-1 text-warning"></i> حضور فیزیکی الزامی است</small>
+                        <p class="small text-muted mb-2">
+                            پس از ارسال درخواست، منتورها باید <span class="text-dark fw-bold">شخصاً برای ملاقات</span> جهت آشنایی و بررسی مشارکت در برنامه NAVOVAR حضور یابند.
+                        </p>
+                        <ul class="small text-muted ps-3 mb-0">
+                            <li><strong>تاریخ و زمان:</strong> <span class="text-dark fw-bold">۱۸ جولای ۲۰۲۶، ساعت ۰۹:۰۰</span></li>
+                            <li><strong>آدرس:</strong> <span class="text-dark fw-bold">شهر دوشنبه، گذرگاه اول خیابان میرزو تورسون‌زاده، ۸/۱</span></li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="bg-white p-4 p-md-5 rounded-4 border shadow-sm">
+                    <h4 class="fw-bold h5 mb-4"><i class="fa-solid fa-id-card text-primary me-2"></i>فرم درخواست منتور</h4>
+
+                    <div id="formAlert" class="alert d-none" role="alert"></div>
+
+                    <form id="mentorForm" class="row g-3" novalidate>
+
+                        <div class="col-12"><h6 class="fw-bold text-secondary border-bottom pb-2 mb-3">اطلاعات شخصی</h6></div>
+
+                        <div class="col-md-6">
+                            <label class="form-label text-muted small fw-medium">نام خانوادگی <span class="text-danger">*</span></label>
+                            <input type="text" name="lastName" class="form-control rounded-3" placeholder="مثال: کریمی" required maxlength="100">
+                        </div>
+
+                        <div class="col-md-6">
+                            <label class="form-label text-muted small fw-medium">نام <span class="text-danger">*</span></label>
+                            <input type="text" name="firstName" class="form-control rounded-3" placeholder="مثال: فرهاد" required maxlength="100">
+                        </div>
+
+                        <div class="col-md-6">
+                            <label class="form-label text-muted small fw-medium">تلفن <span class="text-danger">*</span></label>
+                            <div class="input-group">
+                                <span class="input-group-text bg-light rounded-start-3">+992</span>
+                                <input type="tel" name="phone" class="form-control rounded-end-3" placeholder="900000000" pattern="[0-9]{9}" title="شماره ۹ رقمی" required>
+                            </div>
+                        </div>
+
+                        <div class="col-md-6">
+                            <label class="form-label text-muted small fw-medium">ایمیل <span class="text-danger">*</span></label>
+                            <input type="email" name="email" class="form-control rounded-3" placeholder="mentor@example.com" required maxlength="200">
+                        </div>
+
+                        <div class="col-12 pt-3"><h6 class="fw-bold text-secondary border-bottom pb-2 mb-3">تجربه حرفه‌ای</h6></div>
+
+                        <div class="col-md-6">
+                            <label class="form-label text-muted small fw-medium">تخصص <span class="text-danger">*</span></label>
+                            <select name="specialty" class="form-select rounded-3" required>
+                                <option value="" disabled selected>انتخاب تخصص</option>
+                                <option value="informatics">علوم کامپیوتر / مبانی IT</option>
+                                <option value="python">پایتون و شی‌گرایی</option>
+                                <option value="data-science">دیتا ساینس</option>
+                                <option value="machine-learning">یادگیری ماشین</option>
+                                <option value="deep-learning">یادگیری عمیق / هوش مصنوعی</option>
+                                <option value="robotics">رباتیک</option>
+                                <option value="other">دیگر</option>
+                            </select>
+                        </div>
+
+                        <div class="col-md-6">
+                            <label class="form-label text-muted small fw-medium">سابقه (سال) <span class="text-danger">*</span></label>
+                            <input type="number" name="experienceYears" class="form-control rounded-3" placeholder="۵" min="0" max="60" required>
+                        </div>
+
+                        <div class="col-12">
+                            <label class="form-label text-muted small fw-medium">تحصیلات <span class="text-danger">*</span></label>
+                            <input type="text" name="education" class="form-control rounded-3" placeholder="مثال: دانشگاه دولتی تاجیکستان، دانشکده IT" required maxlength="500">
+                        </div>
+
+                        <div class="col-12">
+                            <label class="form-label text-muted small fw-medium">درباره خود و تجربه تدریس <span class="text-danger">*</span></label>
+                            <textarea name="about" class="form-control rounded-3" rows="4" placeholder="به اختصار تجربه کاری، پروژه‌ها و دلیل علاقه‌مندی خود به منتورینگ در NAVOVAR را شرح دهید" required maxlength="2000"></textarea>
+                        </div>
+
+                        <div class="col-12 pt-3">
+                            <button type="submit" id="submitBtn" class="btn btn-primary w-100 py-2.5 rounded-pill fw-bold shadow">
+                                <i class="fa-solid fa-paper-plane me-2"></i>ارسال درخواست
+                            </button>
+                        </div>
+                    </form>
+                </div>
+
+                <div class="text-center mt-4">
+                    <a href="index.html" class="text-muted small text-decoration-none"><i class="fa-solid fa-arrow-left me-1"></i> بازگشت به صفحه اصلی</a>
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+      (function () {
+        const form = document.getElementById('mentorForm');
+        const alertEl = document.getElementById('formAlert');
+        const submitBtn = document.getElementById('submitBtn');
+
+        function showAlert(type, message) {
+          alertEl.className = 'alert alert-' + type;
+          alertEl.textContent = message;
+          alertEl.classList.remove('d-none');
+          alertEl.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+        }
+
+        form.addEventListener('submit', async function (e) {
+          e.preventDefault();
+          alertEl.classList.add('d-none');
+
+          if (!form.checkValidity()) {
+            form.reportValidity();
+            return;
+          }
+
+          const payload = Object.fromEntries(new FormData(form).entries());
+          payload.experienceYears = Number(payload.experienceYears);
+
+          submitBtn.disabled = true;
+          submitBtn.innerHTML = '<span class="spinner-border spinner-border-sm me-2"></span>در حال ارسال…';
+
+          try {
+            const res = await fetch('/api/mentors', {
+              method: 'POST',
+              headers: { 'Content-Type': 'application/json' },
+              body: JSON.stringify(payload),
+            });
+            const data = await res.json();
+
+            if (!res.ok || !data.success) {
+              throw new Error(data.message || 'ارسال درخواست با خطا مواجه شد');
+            }
+
+            showAlert('success', data.message);
+            form.reset();
+          } catch (err) {
+            showAlert('danger', err.message || 'خطای شبکه. دوباره تلاش کنید.');
+          } finally {
+            submitBtn.disabled = false;
+            submitBtn.innerHTML = '<i class="fa-solid fa-paper-plane me-2"></i>ارسال درخواست';
+          }
+        });
+      })();
+    </script>
+</body>
+</html>

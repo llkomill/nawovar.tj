@@ -1,0 +1,429 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>درگاه آموزشی هوش مصنوعی و آموزش دیجیتال برای همه — NAVOVAR</title>
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Google Fonts & FontAwesome -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+<!-- آیکون‌های پرچم (flag-icons) -->
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/lipis/flag-icons@7.2.3/css/flag-icons.min.css"/>    
+<!-- استایل‌های عمومی پروژه -->
+    <link rel="stylesheet" href="../main.css">
+</head>
+<body>
+
+    <!-- نوار کوچک بالایی -->
+    <div class="top-bar d-none d-md-block">
+        <div class="container d-flex justify-content-between align-items-center">
+            <div>
+                <span class="me-3"><i class="fa-solid fa-location-dot me-1 text-primary"></i> شهر دوشنبه، خیابان رودکی، ۵۷</span>
+                <span><i class="fa-solid fa-phone me-1 text-primary"></i> +992 (44) 600-11-11</span>
+            </div>
+            <div>
+                <a href="#" class="me-3"><i class="fa-brands fa-telegram"></i></a>
+                <a href="#" class="me-3"><i class="fa-brands fa-facebook"></i></a>
+                <a href="#"><i class="fa-brands fa-instagram"></i></a>
+            </div>
+        </div>
+    </div>
+
+    <!-- ناوبری (سربرگ روشن) -->
+    <nav class="navbar navbar-expand-lg navbar-light sticky-top">
+        <div class="container">
+            <a class="navbar-brand" href="#"><i class="fa-solid fa-graduation-cap me-2 text-primary"></i>NAVOVAR<span>.TJ</span></a>
+            
+            <div class="d-flex order-lg-3 gap-2 align-items-center">
+                <!-- انتخابگر زبان -->
+                <div class="dropdown lang-selector">
+                    <button class="btn btn-lang dropdown-toggle" type="button" id="langDropdown" data-bs-toggle="dropdown" aria-expanded="false">
+                        <i class="fa-solid fa-globe me-1"></i> FA
+                    </button>
+                    <ul class="dropdown-menu dropdown-menu-end" aria-labelledby="langDropdown">
+                        <li><a class="dropdown-item" href="../index.html">Тоҷикӣ (TG)</a></li>
+                        <li><a class="dropdown-item" href="../fa/index.html">فارسی (FA)</a></li>
+                        <li><a class="dropdown-item" href="../ru/index.html">Русский (RU)</a></li>
+                        <li><a class="dropdown-item" href="../en/index.html">English (EN)</a></li>
+                    </ul>
+                </div>
+                
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavbar" aria-controls="mainNavbar" aria-expanded="false" aria-label="تغییر وضعیت ناوبری">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+            </div>
+
+            <div class="collapse navbar-collapse order-lg-2" id="mainNavbar">
+                <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+                    <li class="nav-item"><a class="nav-link active" href="#home">صفحه اصلی</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#program">برنامه آموزشی</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#about">درباره آموزشگاه</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contacts">تماس‌ها</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- بنر اصلی (Hero) -->
+    <section id="home" class="hero-section">
+        <div class="container">
+            <div class="row align-items-center g-5">
+                <div class="col-lg-8">
+                    <span class="badge bg-primary-subtle text-primary border border-primary-subtle px-3 py-2 rounded-pill mb-3" style="font-weight:600;">مؤسسه آموزشی مشترک خارج از مدرسه</span>
+                    <h1 class="hero-title">آموزش و بهره‌برداری از فناوری‌های نوین اطلاعاتی و مخابراتی <span>ناواور</span></h1>
+                    <p class="lead text-muted mb-4">
+                        دوره هدفمند چهارساله (۲۰۲۶–۲۰۳۰ م.) ویژه دانش‌آموزان پایه هشتم مدارس متوسطه عمومی. گزینش رقابتی سخت‌گیرانه انجام می‌شود. تنها دانش‌آموزان موفق به ادامه تحصیل در مراحل بعدی راه می‌یابند.
+                    </p>
+                    <div class="d-flex gap-3">
+                        <a href="register.html" class="btn btn-primary btn-lg px-4 rounded-pill"><i class="fa-solid fa-user-plus me-2"></i>پذیرش صرفاً دانش‌آموزان پایه هشتم (آزمون)</a>
+						<a href="mentor.html" class="btn btn-outline-secondary btn-lg px-4 rounded-pill"><i class="fa-solid fa-chalkboard-user me-2"></i>منتور شوید</a>
+                    </div>
+                </div>
+                <div class="col-lg-4 text-center d-none d-lg-block">
+                    <i class="fa-solid fa-network-wired text-primary-emphasis" style="font-size: 11rem; opacity: 0.12;"></i>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- برنامه آموزشی اصلاح‌شده جدید -->
+    <section id="program" class="py-5 my-4">
+        <div class="container">
+            <div class="text-center mb-5">
+                <span class="badge bg-success-subtle text-success border border-success-subtle px-3 py-2 rounded-pill mb-2" style="font-weight:600;">
+                    <i class="fa-solid fa-robot me-1"></i> استفاده پیوسته از دستیار هوش مصنوعی در هر درس
+                </span>
+                <h2 class="fw-bold">برنامه بنیادین ۴ساله «فناوری‌ها و IT»</h2>
+                <p class="text-muted max-width-700 mx-auto">
+                    مسیر جامع برای دانش‌آموزان (گروه پایه — کلاس هشتم) برای سال‌های ۲۰۲۶–۲۰۳۰. <br>
+                    <strong>برنامه کلاس‌ها:</strong> ۳ بار در هفته از ساعت ۱۵:۰۰ تا ۱۷:۰۰ برای هر گروه.
+                </p>
+            </div>
+
+            <!-- تب‌های سال‌های تحصیلی (Bootstrap Tabs) -->
+            <ul class="nav nav-pills justify-content-center mb-4 gap-2" id="programTabs" role="tablist">
+                <li class="nav-item" role="presentation">
+                    <button class="nav-link active rounded-pill px-4" id="year1-tab" data-bs-toggle="tab" data-bs-target="#year1" type="button" role="tab">سال ۱ (۲۰۲۶-۲۰۲۷)</button>
+                </li>
+                <li class="nav-item" role="presentation">
+                    <button class="nav-link rounded-pill px-4" id="year2-tab" data-bs-toggle="tab" data-bs-target="#year2" type="button" role="tab">سال ۲ (۲۰۲۷-۲۰۲۸)</button>
+                </li>
+                <li class="nav-item" role="presentation">
+                    <button class="nav-link rounded-pill px-4" id="year3-tab" data-bs-toggle="tab" data-bs-target="#year3" type="button" role="tab">سال ۳ (۲۰۲۸-۲۰۲۹)</button>
+                </li>
+                <li class="nav-item" role="presentation">
+                    <button class="nav-link rounded-pill px-4" id="year4-tab" data-bs-toggle="tab" data-bs-target="#year4" type="button" role="tab">سال ۴ (۲۰۲۹-۲۰۳۰)</button>
+                </li>
+            </ul>
+
+            <!-- محتوای تب‌ها -->
+            <div class="tab-content bg-white p-4 p-md-5 rounded-4 border shadow-sm" id="programTabsContent">
+                
+                <!-- سال ۱ -->
+                <div class="tab-pane fade show active" id="year1" role="tabpanel">
+					<div class="row g-4 align-items-center">
+						<div class="col-lg-7">
+							<div class="d-flex align-items-center mb-3">
+								<div class="icon-box me-3 mb-0"><i class="fa-solid fa-desktop"></i></div>
+								<div>
+									<span class="text-primary small fw-bold">سطح: مقدماتی (مبانی علوم رایانه برای پایه‌های ۵ تا ۱۱)</span>
+									<h3 class="fw-bold h4 mb-0">مبانی علوم رایانه: از صفر تا حرفه‌ای</h3>
+								</div>
+							</div>
+							<p class="text-muted">
+								آغاز بنیادین ورود به دنیای علوم رایانه. بررسی ماهیت اطلاعات، دستگاه‌های عددنویسی، اصول کدگذاری داده‌ها و همچنین معماری رایانه‌ها و شبکه‌های امروزی.
+							</p>
+							
+							<div class="p-3 rounded-3 bg-light border-start border-primary border-3 my-3">
+								<small class="fw-bold d-block text-dark mb-1"><i class="fa-solid fa-microchip me-1 text-primary"></i> نقش دستیار هوش مصنوعی در سال اول:</small>
+								<span class="small text-muted">راهنمای تعاملی. به دانش‌آموز کمک می‌کند اعداد را بین دستگاه‌های عددنویسی «در لحظه» تبدیل کند، جدول‌های کدگذاری را توضیح می‌دهد و پس از هر مبحث آزمون‌های کوتاه آزمایشی می‌سازد.</span>
+							</div>
+						</div>
+						<div class="col-lg-5">
+							<div class="list-group list-group-flush border rounded-3 bg-light">
+								<div class="list-group-item d-flex justify-content-between align-items-center bg-transparent">
+									<span><i class="fa-solid fa-circle-play me-2 text-primary small"></i>اطلاعات، انواع و ویژگی‌های آن</span>
+									<span class="badge bg-secondary rounded-pill">تفکیک‌شده بر حسب ساعت</span>
+								</div>
+								<div class="list-group-item d-flex justify-content-between align-items-center bg-transparent">
+									<span><i class="fa-solid fa-circle-play me-2 text-primary small"></i>دستگاه‌های عددنویسی (دودویی، هشت‌هشتی، شانزده‌شانزدهی)</span>
+									<span class="badge bg-secondary rounded-pill">تفکیک‌شده بر حسب ساعت</span>
+								</div>
+								<div class="list-group-item d-flex justify-content-between align-items-center bg-transparent">
+									<span><i class="fa-solid fa-circle-play me-2 text-primary small"></i>نمایش و کدگذاری اطلاعات متنی، تصویری و صوتی</span>
+									<span class="badge bg-secondary rounded-pill">تفکیک‌شده بر حسب ساعت</span>
+								</div>
+								<div class="list-group-item d-flex justify-content-between align-items-center bg-transparent">
+									<span><i class="fa-solid fa-circle-play me-2 text-primary small"></i>مبانی منطقی ماشین‌های حسابگر، معماری رایانه و سیستم‌عامل</span>
+									<span class="badge bg-secondary rounded-pill">تفکیک‌شده بر حسب ساعت</span>
+								</div>
+							</div>
+						</div>
+					</div>
+				</div>
+
+                <!-- سال ۲ -->
+                <div class="tab-pane fade" id="year2" role="tabpanel">
+                    <div class="row g-4 align-items-center">
+                        <div class="col-lg-7">
+                            <div class="d-flex align-items-center mb-3">
+                                <div class="icon-box me-3 mb-0" style="background-color:rgba(245,158,11,0.08); color:#f59e0b;"><i class="fa-brands fa-python"></i></div>
+                                <div>
+                                    <span class="text-warning small fw-bold">سطح: مهندسی (پایه هشتم +)</span>
+                                    <h3 class="fw-bold h4 mb-0">برنامه‌نویسی و برنامه‌نویسی شیءگرا (OOP) با پایتون</h3>
+                                </div>
+                            </div>
+                            <p class="text-muted">ورود عمیق به توسعه نرم‌افزار. فراگیری ساختارهای داده، نحو زبان پایتون، الگوی برنامه‌نویسی شیءگرا (OOP)، کار با کتابخانه‌ها و پایگاه‌های داده.</p>
+                            
+                            <div class="p-3 rounded-3 bg-light border-start border-warning border-3 my-3">
+                                <small class="fw-bold d-block text-dark mb-1"><i class="fa-solid fa-code-branch me-1 text-warning"></i> نقش دستیار هوش مصنوعی در سال دوم:</small>
+                                <span class="small text-muted">همراه مجازی در بازبینی کد (Code Review). به یافتن باگ‌ها کمک می‌کند، خطاهای منطقی در کد را توضیح می‌دهد و بهینه‌سازی الگوریتم‌ها را پیشنهاد می‌کند.</span>
+                            </div>
+                        </div>
+                        <div class="col-lg-5">
+                            <div class="list-group list-group-flush border rounded-3 bg-light">
+                                <div class="list-group-item d-flex justify-content-between align-items-center bg-transparent">
+                                    <span><i class="fa-solid fa-circle-play me-2 text-warning small"></i>نحو و ساختارهای داده</span>
+                                    <span class="badge bg-secondary rounded-pill">تفکیک‌شده بر حسب ساعت</span>
+                                </div>
+                                <div class="list-group-item d-flex justify-content-between align-items-center bg-transparent">
+                                    <span><i class="fa-solid fa-circle-play me-2 text-warning small"></i>مفاهیم برنامه‌نویسی شیءگرا (کلاس‌ها، اشیاء)</span>
+                                    <span class="badge bg-secondary rounded-pill">تفکیک‌شده بر حسب ساعت</span>
+                                </div>
+                                <div class="list-group-item d-flex justify-content-between align-items-center bg-transparent">
+                                    <span><i class="fa-solid fa-circle-play me-2 text-warning small"></i>توسعه برنامه‌های کاربردی</span>
+                                    <span class="badge bg-secondary rounded-pill">تفکیک‌شده بر حسب ساعت</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- سال ۳ -->
+                <div class="tab-pane fade" id="year3" role="tabpanel">
+                    <div class="row g-4 align-items-center">
+                        <div class="col-lg-7">
+                            <div class="d-flex align-items-center mb-3">
+                                <div class="icon-box me-3 mb-0" style="background-color:rgba(16,185,129,0.08); color:var(--accent-color);"><i class="fa-solid fa-calculator"></i></div>
+                                <div>
+                                    <span class="text-success small fw-bold">سطح: علمی</span>
+                                    <h3 class="fw-bold h4 mb-0">یادگیری ماشین و ریاضیات هوش مصنوعی</h3>
+                                </div>
+                            </div>
+                            <p class="text-muted">مطالعه مبانی ریاضی هوش مصنوعی: عناصر جبر خطی، نظریه احتمالات و آنالیز ریاضی. طراحی مدل‌های کلاسیک یادگیری ماشین (Machine Learning) و معماری شبکه‌های عصبی ساده.</p>
+                            
+                            <div class="p-3 rounded-3 bg-light border-start border-success border-3 my-3">
+                                <small class="fw-bold d-block text-dark mb-1"><i class="fa-solid fa-square-root-variable me-1 text-success"></i> نقش دستیار هوش مصنوعی در سال سوم:</small>
+                                <span class="small text-muted">تمرین‌دهنده ریاضی. مجموعه‌داده‌ها را برای آموزش مدل‌ها تولید می‌کند، فضاهای چندبعدی و توابع زیان را تصویرسازی می‌کند و فرمول‌های پیچیده را توضیح می‌دهد.</span>
+                            </div>
+                        </div>
+                        <div class="col-lg-5">
+                            <div class="list-group list-group-flush border rounded-3 bg-light">
+                                <div class="list-group-item d-flex justify-content-between align-items-center bg-transparent">
+                                    <span><i class="fa-solid fa-circle-play me-2 text-success small"></i>آنالیز ریاضی و جبر خطی</span>
+                                    <span class="badge bg-secondary rounded-pill">تفکیک‌شده بر حسب ساعت</span>
+                                </div>
+                                <div class="list-group-item d-flex justify-content-between align-items-center bg-transparent">
+                                    <span><i class="fa-solid fa-circle-play me-2 text-success small"></i>الگوریتم‌های یادگیری ماشین کلاسیک</span>
+                                    <span class="badge bg-secondary rounded-pill">تفکیک‌شده بر حسب ساعت</span>
+                                </div>
+                                <div class="list-group-item d-flex justify-content-between align-items-center bg-transparent">
+                                    <span><i class="fa-solid fa-circle-play me-2 text-success small"></i>نظریه شبکه‌های عصبی</span>
+                                    <span class="badge bg-secondary rounded-pill">تفکیک‌شده بر حسب ساعت</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- سال ۴ -->
+                <div class="tab-pane fade" id="year4" role="tabpanel">
+                    <div class="row g-4 align-items-center">
+                        <div class="col-lg-7">
+                            <div class="d-flex align-items-center mb-3">
+                                <div class="icon-box me-3 mb-0" style="background-color:rgba(13,110,253,0.08); color:var(--primary-color);"><i class="fa-solid fa-brain"></i></div>
+                                <div>
+                                    <span class="text-primary small fw-bold">سطح: تخصصی (پایانی)</span>
+                                    <h3 class="fw-bold h4 mb-0">یادگیری عمیق، علم داده و کار عملی هوش مصنوعی</h3>
+                                </div>
+                            </div>
+                            <p class="text-muted">طراحی شبکه‌های عصبی عمیق پیچیده (Deep Learning)، بینایی رایانه‌ای، پردازش زبان طبیعی (NLP). آشنایی با علم داده (Data Science). پایان سال — دفاع از پروژه عملی نهایی برای به‌کارگیری هوش مصنوعی در بخش واقعی.</p>
+                            
+                            <div class="p-3 rounded-3 bg-light border-start border-primary border-3 my-3">
+                                <small class="fw-bold d-block text-dark mb-1"><i class="fa-solid fa-graduation-cap me-1 text-primary"></i> نقش دستیار هوش مصنوعی در سال چهارم:</small>
+                                <span class="small text-muted">همکار ارشد فنی (Senior Engineer). در برنامه‌ریزی معماری پروژه پایان‌نامه، بهینه‌سازی وزن‌های شبکه‌های عصبی و استقرار مدل‌ها یاری می‌رساند.</span>
+                            </div>
+                        </div>
+                        <div class="col-lg-5">
+                            <div class="list-group list-group-flush border rounded-3 bg-light">
+                                <div class="list-group-item d-flex justify-content-between align-items-center bg-transparent">
+                                    <span><i class="fa-solid fa-circle-play me-2 text-primary small"></i>شبکه‌های عصبی عمیق (Deep Learning)</span>
+                                    <span class="badge bg-secondary rounded-pill">تفکیک‌شده بر حسب ساعت</span>
+                                </div>
+                                <div class="list-group-item d-flex justify-content-between align-items-center bg-transparent">
+                                    <span><i class="fa-solid fa-circle-play me-2 text-primary small"></i>تحلیل کلان‌داده‌ها (Data Science)</span>
+                                    <span class="badge bg-secondary rounded-pill">تفکیک‌شده بر حسب ساعت</span>
+                                </div>
+                                <div class="list-group-item d-flex justify-content-between align-items-center bg-transparent">
+                                    <span><i class="fa-solid fa-circle-play me-2 text-primary small"></i>دفاع از پروژه پایان‌نامه هوش مصنوعی</span>
+                                    <span class="badge bg-success text-white rounded-pill">پایان دوره</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- درباره آموزشگاه / مفاد اساسنامه -->
+    <section id="about" class="py-5 bg-white border-top border-bottom">
+        <div class="container">
+            <div class="row g-5 align-items-center">
+                <div class="col-lg-6">
+                    <h2 class="fw-bold mb-4">وضعیت حقوقی مؤسسه</h2>
+                    <p class="text-muted mb-4">
+                        مؤسسه آموزشی مشترک خارج از مدرسه فناوری‌های اطلاعات و ارتباطات <strong>«ناواور»</strong> با مساعدت و تلاش‌های سرویس ارتباطات نزد حکومت جمهوری تاجیکستان، شرکت سهامی خاص «بابیلون-تی» و شهروند جمهوری تاجیکستان شریف‌اف طالب ظریف‌اویچ (طالب رازی) تأسیس شده است. فعالیت آن کاملاً تابع قوانین جمهوری تاجیکستان است.
+                    </p>
+                    <div class="d-flex mb-3">
+                        <div class="text-primary me-3 fs-5"><i class="fa-solid fa-circle-check"></i></div>
+                        <div>
+                            <h5 class="fw-bold h6 mb-1">استانداردهای دولتی</h5>
+                            <p class="text-muted small mb-0">انطباق کامل با قانون اساسی جمهوری تاجیکستان، قانون جمهوری تاجیکستان «درباره آموزش و پرورش» و سایر اسناد هنجاری-حقوقی.</p>
+                        </div>
+                    </div>
+                    <div class="d-flex mb-3">
+                        <div class="text-primary me-3 fs-5"><i class="fa-solid fa-circle-check"></i></div>
+                        <div>
+                            <h5 class="fw-bold h6 mb-1">محیط چندزبانه</h5>
+                            <p class="text-muted small mb-0">نام رسمی مؤسسه در اساسنامه به زبان دولتی (تاجیکی)، روسی و انگلیسی تثبیت شده است.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                    <div class="p-4 rounded-4" style="background-color: var(--light-bg); border: 1px solid #e2e8f0;">
+                        <h4 class="fw-bold h5 mb-3"><i class="fa-solid fa-building-shield text-primary me-2"></i>گزیده‌ای از اساسنامه (مقررات عمومی)</h4>
+                        <hr>
+                        <p class="small text-muted"><strong>بند ۴:</strong> مؤسسه شخصیت حقوقی مستقل است، دارای اموال مجزا، ترازنامه مستقل، حساب‌های بانکی به ارز ملی و خارجی، مهر گرد و تمبر با نام خود می‌باشد.</p>
+                        <p class="small text-muted mb-0"><strong>بند ۱۱:</strong> مؤسسه حق دارد آموزش رایگان را برای دانش‌آموزان و متخصصان جوان سازماندهی و اجرا کند و همچنین دوره‌های تخصصی پولی را راه‌اندازی نماید.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+	<section class="py-5 bg-primary text-white position-relative overflow-hidden">
+    <div class="position-absolute top-0 start-0 w-100 h-100" style="opacity: 0.05; background-image: linear-gradient(rgba(255,255,255,0.1) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,0.1) 1px, transparent 1px); background-size: 20px 20px;"></div>
+    
+    <div class="container position-relative">
+        <div class="row align-items-center g-4">
+            <div class="col-lg-8 text-center text-lg-start">
+                <span class="badge bg-white text-primary px-3 py-2 rounded-pill mb-3 fw-bold">تشکیل تیم NAVOVAR</span>
+                <h3 class="fw-bold h2 mb-2">از معلمان و منتورهای IT برای همکاری دعوت می‌کنیم</h3>
+                <p class="mb-3 opacity-90 leading-relaxed">
+                    آیا در زمینه علوم رایانه، برنامه‌نویسی پایتون، علم داده یا هوش مصنوعی متخصص هستید؟ می‌خواهید در آموزش نسل جدید رهبران فناوری تاجیکستان بر اساس برنامه‌ای پیشرو مشارکت کنید؟ درخواست خود را به فهرست منتورهای ما ارسال کنید.
+                </p>
+                <p class="mb-0 small opacity-90">
+                    <i class="fa-solid fa-calendar-check me-1"></i>
+                    <strong>نشست حضوری منتورها:</strong> جلسه حضوری مربیان: سه‌شنبه و پنجشنبه هر هفته، ساعت ۱۵:۰۰ تا ۱۷:۰۰، دوشنبه، پاساژ اول، خیابان میرزا تورسون‌زاده، پلاک ۸/۱.
+                </p>
+            </div>
+            <div class="col-lg-4 text-center text-lg-end">
+                <a href="mentor.html" class="btn btn-light btn-lg px-5 py-3 rounded-pill fw-bold text-primary shadow">
+                    <i class="fa-solid fa-user-plus me-2"></i>منتور شوید
+                </a>
+            </div>
+        </div>
+    </div>
+</section>
+
+    <!-- تماس‌ها -->
+    <section id="contacts" class="py-5 my-4">
+        <div class="container">
+            <div class="row g-5">
+                <div class="col-lg-5">
+                    <h2 class="fw-bold mb-4">با ما تماس بگیرید</h2>
+                    <p class="text-muted mb-4">مسیر خود را در حوزه فناوری‌های پیشرفته همراه با آموزشگاه NAVOVAR آغاز کنید.</p>
+                    <ul class="list-unstyled">
+                        <li class="mb-3 d-flex">
+                            <i class="fa-solid fa-location-dot text-primary me-3 fs-5 mt-1"></i>
+                            <span>جمهوری تاجیکستان، ۷۳۴۰۲۵، شهر دوشنبه، خیابان رودکی، ۵۷</span>
+                        </li>
+                        <li class="mb-3 d-flex align-items-center">
+                            <i class="fa-solid fa-envelope text-primary me-3 fs-5"></i>
+                            <span>info@navovar.tj</span>
+                        </li>
+                        <li class="mb-3 d-flex align-items-center">
+                            <i class="fa-solid fa-phone text-primary me-3 fs-5"></i>
+                            <span>+992 (44) 600-11-11</span>
+                        </li>
+                    </ul>
+                </div>
+                <div class="col-lg-7">
+                    <form class="row g-3 p-4 bg-white rounded-4 border shadow-sm">
+                        <div class="col-md-6">
+                            <label class="form-label text-muted small fw-medium">نام و نام خانوادگی</label>
+                            <input type="text" class="form-control rounded-3" placeholder="ایوان ایوانوف">
+                        </div>
+                        <div class="col-md-6">
+                            <label class="form-label text-muted small fw-medium">تلفن</label>
+                            <input type="tel" class="form-control rounded-3" placeholder="+992">
+                        </div>
+                        <div class="col-12">
+                            <label class="form-label text-muted small fw-medium">سال تحصیلی مورد نظر</label>
+                            <select class="form-select rounded-3">
+                                <option selected>انتخاب کنید...</option>
+                                <option>سال ۱ (۲۰۲۶-۲۰۲۷): مبانی علوم رایانه</option>
+                                <option>سال ۲ (۲۰۲۷-۲۰۲۸): برنامه‌نویسی پایتون و OOP</option>
+                                <option>سال ۳ (۲۰۲۸-۲۰۲۹): یادگیری ماشین و ریاضیات هوش مصنوعی</option>
+                                <option>سال ۴ (۲۰۲۹-۲۰۳۰): یادگیری عمیق و علم داده</option>
+                            </select>
+                        </div>
+                        <div class="col-12">
+                            <button type="submit" class="btn btn-primary px-4 py-2 rounded-pill mt-2">ارسال درخواست</button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- پاورقی -->
+    <footer>
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-lg-5">
+                    <h5><i class="fa-solid fa-graduation-cap me-2 text-primary"></i>NAVOVAR.TJ</h5>
+                    <p class="small pe-lg-5">مؤسسه آموزشی مشترک خارج از مدرسه نسل جدید که آینده صنعت دیجیتال تاجیکستان را شکل می‌دهد.</p>
+                </div>
+                <div class="col-md-6 col-lg-3">
+                    <h5>ناوبری</h5>
+                    <ul class="list-unstyled small">
+                        <li><a href="#home">صفحه اصلی</a></li>
+                        <li><a href="#program">برنامه</a></li>
+                        <li><a href="#about">درباره آموزشگاه</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-4">
+                    <h5>همکاران</h5>
+                    <ul class="list-unstyled small">
+			<li><a href="#">Хадамоти алоқа назди Ҳукумати Ҷумҳурии Тоҷикистон</a></li>
+			<li><a href="#">ЧДММ "Вавилон-Т"</a></li>
+                        <li><a href="https://cit.tj" target="_blank">Маркази технологияҳои иттилоотӣ (cit.tj)</a></li>
+                        <li><a href="https://ai.cit.tj" 					target="_blank">Портали Ҳуши маснуъӣ ва саводи рақамӣ барои ҳама (ai.cit.tj)</a></li>
+			Технологияҳои иттилоотӣ барои забони тоҷикӣ (termcom.tj)</a></li>
+                        <li><a href="https://www.termcom.tj"	
+                     </ul>
+                </div>
+            </div>
+            <div class="footer-bottom text-center text-md-start d-md-flex justify-content-between small">
+                <p class="mb-md-0">&copy; 2026 مؤسسه آموزشی مشترک خارج از مدرسه «ناواور». تمامی حقوق محفوظ است.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap 5 JS Bundle -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
